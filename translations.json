@@ -1,0 +1,2416 @@
+{
+  "categories": {
+    "rent": {
+      "en": "Housing / Rent",
+      "es": "Vivienda / Alquiler"
+    },
+    "population": {
+      "en": "Population and Society",
+      "es": "Población y sociedad"
+    },
+    "income": {
+      "en": "Income and Inequality",
+      "es": "Renta y desigualdad"
+    },
+    "migration": {
+      "en": "Migration",
+      "es": "Migración"
+    },
+    "buildings": {
+      "en": "Buildings and Property",
+      "es": "Edificios e inmuebles"
+    },
+    "elections": {
+      "en": "Elections and Voting",
+      "es": "Elecciones y voto"
+    },
+    "land_cover": {
+      "en": "Land Cover and Agriculture",
+      "es": "Cobertura del suelo y agricultura"
+    },
+    "water": {
+      "en": "Hydrology and Water Infrastructure",
+      "es": "Hidrología e infraestructuras hidráulicas"
+    },
+    "upct": {
+      "en": "Water Quality and Hydrodynamics",
+      "es": "Calidad del agua e hidrodinámica"
+    },
+    "marine_vegetation": {
+      "en": "Marine Vegetation",
+      "es": "Vegetación marina"
+    },
+    "monitoring": {
+      "en": "Water Quality Monitoring Stations",
+      "es": "Estaciones de seguimiento de la calidad del agua"
+    },
+    "tourism": {
+      "en": "Tourism and Tourist Accommodation",
+      "es": "Turismo y alojamientos turísticos"
+    },
+    "businesses": {
+      "en": "Business and Economic Activity",
+      "es": "Empresas y actividad económica"
+    }
+  },
+  "datasets": {
+    "rent": {
+      "en": "Rental Prices",
+      "es": "Precios del alquiler"
+    },
+    "education": {
+      "en": "Educational Attainment",
+      "es": "Nivel de formación alcanzado"
+    },
+    "employment": {
+      "en": "Activity Status",
+      "es": "Relación con la actividad"
+    },
+    "employment_sector": {
+      "en": "Employment by Economic Sector",
+      "es": "Empleo por actividad económica"
+    },
+    "occupation": {
+      "en": "Occupation",
+      "es": "Ocupación"
+    },
+    "population_age": {
+      "en": "Population by Age",
+      "es": "Población por edad"
+    },
+    "population_birthplace": {
+      "en": "Population by Place of Birth",
+      "es": "Población por lugar de nacimiento"
+    },
+    "population_nationality": {
+      "en": "Population by Nationality",
+      "es": "Población por nacionalidad"
+    },
+    "income": {
+      "en": "Income",
+      "es": "Renta"
+    },
+    "income_demographics": {
+      "en": "Household and Population Characteristics",
+      "es": "Características de los hogares y la población"
+    },
+    "income_inequality": {
+      "en": "Income Inequality",
+      "es": "Desigualdad de renta"
+    },
+    "income_sources": {
+      "en": "Sources of Income",
+      "es": "Fuentes de ingreso"
+    },
+    "migration_arrival_municipality": {
+      "en": "Arrival in Spain — Municipalities",
+      "es": "Llegada a España — Municipios"
+    },
+    "migration_arrival_section": {
+      "en": "Arrival in Spain — Census Sections",
+      "es": "Llegada a España — Secciones censales"
+    },
+    "migration_previous_residence": {
+      "en": "Previous Residence",
+      "es": "Residencia anterior"
+    },
+    "building_construction": {
+      "en": "Building Construction",
+      "es": "Construcción de edificios"
+    },
+    "building_stock": {
+      "en": "Building Stock",
+      "es": "Parque de edificios"
+    },
+    "building_footprints": {
+      "en": "Building Footprints",
+      "es": "Huellas de edificios"
+    },
+    "mapaelectoral_general": {
+      "en": "General Elections",
+      "es": "Elecciones generales"
+    },
+    "mapaelectoral_municipal": {
+      "en": "Municipal Elections",
+      "es": "Elecciones municipales"
+    },
+    "mapaelectoral_european": {
+      "en": "European Parliament Elections",
+      "es": "Elecciones al Parlamento Europeo"
+    },
+    "land_siose": {
+      "en": "SIOSE 2005–2014",
+      "es": "SIOSE 2005–2014"
+    },
+    "land_siose_ar": {
+      "en": "SIOSE High Resolution 2017–2020",
+      "es": "SIOSE Alta Resolución 2017–2020"
+    },
+    "land_sigpac": {
+      "en": "SIGPAC 2026",
+      "es": "SIGPAC 2026"
+    },
+    "water_groundwater": {
+      "en": "Aquifers and groundwater",
+      "es": "Acuíferos y aguas subterráneas"
+    },
+    "water_surface": {
+      "en": "Surface water bodies",
+      "es": "Masas de agua superficiales"
+    },
+    "water_infrastructure": {
+      "en": "Water infrastructure",
+      "es": "Infraestructuras hidráulicas"
+    },
+    "water_network": {
+      "en": "Hydrographic networks",
+      "es": "Redes hidrográficas"
+    },
+    "water_demand": {
+      "en": "Agricultural water demand",
+      "es": "Demanda de agua agrícola"
+    },
+    "water_planning": {
+      "en": "Hydrological planning",
+      "es": "Planificación hidrológica"
+    },
+    "water_pressure": {
+      "en": "Environmental pressures",
+      "es": "Presiones ambientales"
+    },
+    "water_protected": {
+      "en": "Protected areas",
+      "es": "Zonas protegidas"
+    },
+    "upct_monitoring": {
+      "en": "Water quality monitoring grids",
+      "es": "Mallas de seguimiento de calidad del agua"
+    },
+    "upct_archive": {
+      "en": "Archived monitoring grids",
+      "es": "Mallas de seguimiento archivadas"
+    },
+    "upct_roms2018": {
+      "en": "ROMS 2018 model snapshots",
+      "es": "Instantáneas del modelo ROMS 2018"
+    },
+    "upct_roms2021": {
+      "en": "ROMS 2021 model snapshots",
+      "es": "Instantáneas del modelo ROMS 2021"
+    },
+    "upct_masks": {
+      "en": "ROMS wet/dry masks",
+      "es": "Máscaras húmedo/seco ROMS"
+    },
+    "marine_vegetation": {
+      "en": "Marine Vegetation",
+      "es": "Vegetación marina"
+    },
+    "station_upct": {
+      "en": "Station measurements — UPCT",
+      "es": "Mediciones por estación — UPCT"
+    },
+    "station_imida": {
+      "en": "Station measurements — IMIDA",
+      "es": "Mediciones por estación — IMIDA"
+    },
+    "satellite_predictions": {
+      "en": "Satellite-based predictions",
+      "es": "Predicciones satelitales"
+    },
+    "tourism": {
+      "en": "Tourist accommodation — INE",
+      "es": "Viviendas turísticas — INE"
+    },
+    "crem_establishments": {
+      "en": "Establishments (2009–2015)",
+      "es": "Establecimientos (2009–2015)"
+    },
+    "crem_dirce": {
+      "en": "Active enterprises (2016–2025)",
+      "es": "Empresas activas (2016–2025)"
+    }
+  },
+  "indicators": {
+    "rent": {
+      "Alquiler de vivienda colectiva": {
+        "en": "Collective Housing Rent",
+        "es": "Alquiler de vivienda colectiva"
+      },
+      "Alquiler de vivienda unifamiliar": {
+        "en": "Single-Family Housing Rent",
+        "es": "Alquiler de vivienda unifamiliar"
+      }
+    },
+    "education": {
+      "Total Nacional: Total Nacional | Sexo: Hombres | Nivel de formación alcanzado: Educación primaria e inferior": {
+        "en": "Sex: Male | Educational Attainment: Primary Education or Below",
+        "es": "Sexo: Hombres | Nivel de formación alcanzado: Educación primaria e inferior"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Nivel de formación alcanzado: Educación superior": {
+        "en": "Sex: Male | Educational Attainment: Higher Education",
+        "es": "Sexo: Hombres | Nivel de formación alcanzado: Educación superior"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Nivel de formación alcanzado: Primera etapa de Educación Secundaria y similar": {
+        "en": "Sex: Male | Educational Attainment: Lower Secondary Education and Equivalent",
+        "es": "Sexo: Hombres | Nivel de formación alcanzado: Primera etapa de Educación Secundaria y similar"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Nivel de formación alcanzado: Segunda etapa de Educación Secundaria y Educación Postsecundaria no Superior": {
+        "en": "Sex: Male | Educational Attainment: Upper Secondary and Post-secondary Non-tertiary Education",
+        "es": "Sexo: Hombres | Nivel de formación alcanzado: Segunda etapa de Educación Secundaria y Educación Postsecundaria no Superior"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Nivel de formación alcanzado: Total": {
+        "en": "Sex: Male | Educational Attainment: All Education Levels",
+        "es": "Sexo: Hombres | Nivel de formación alcanzado: Total"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Nivel de formación alcanzado: Educación primaria e inferior": {
+        "en": "Sex: Female | Educational Attainment: Primary Education or Below",
+        "es": "Sexo: Mujeres | Nivel de formación alcanzado: Educación primaria e inferior"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Nivel de formación alcanzado: Educación superior": {
+        "en": "Sex: Female | Educational Attainment: Higher Education",
+        "es": "Sexo: Mujeres | Nivel de formación alcanzado: Educación superior"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Nivel de formación alcanzado: Primera etapa de Educación Secundaria y similar": {
+        "en": "Sex: Female | Educational Attainment: Lower Secondary Education and Equivalent",
+        "es": "Sexo: Mujeres | Nivel de formación alcanzado: Primera etapa de Educación Secundaria y similar"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Nivel de formación alcanzado: Segunda etapa de Educación Secundaria y Educación Postsecundaria no Superior": {
+        "en": "Sex: Female | Educational Attainment: Upper Secondary and Post-secondary Non-tertiary Education",
+        "es": "Sexo: Mujeres | Nivel de formación alcanzado: Segunda etapa de Educación Secundaria y Educación Postsecundaria no Superior"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Nivel de formación alcanzado: Total": {
+        "en": "Sex: Female | Educational Attainment: All Education Levels",
+        "es": "Sexo: Mujeres | Nivel de formación alcanzado: Total"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Nivel de formación alcanzado: Educación primaria e inferior": {
+        "en": "Sex: Both Sexes | Educational Attainment: Primary Education or Below",
+        "es": "Sexo: Total | Nivel de formación alcanzado: Educación primaria e inferior"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Nivel de formación alcanzado: Educación superior": {
+        "en": "Sex: Both Sexes | Educational Attainment: Higher Education",
+        "es": "Sexo: Total | Nivel de formación alcanzado: Educación superior"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Nivel de formación alcanzado: Primera etapa de Educación Secundaria y similar": {
+        "en": "Sex: Both Sexes | Educational Attainment: Lower Secondary Education and Equivalent",
+        "es": "Sexo: Total | Nivel de formación alcanzado: Primera etapa de Educación Secundaria y similar"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Nivel de formación alcanzado: Segunda etapa de Educación Secundaria y Educación Postsecundaria no Superior": {
+        "en": "Sex: Both Sexes | Educational Attainment: Upper Secondary and Post-secondary Non-tertiary Education",
+        "es": "Sexo: Total | Nivel de formación alcanzado: Segunda etapa de Educación Secundaria y Educación Postsecundaria no Superior"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Nivel de formación alcanzado: Total": {
+        "en": "Sex: Both Sexes | Educational Attainment: All Education Levels",
+        "es": "Sexo: Total | Nivel de formación alcanzado: Total"
+      }
+    },
+    "employment": {
+      "Total Nacional: Total Nacional | Sexo: Hombres | Relación con la actividad: Estudiante": {
+        "en": "Sex: Male | Activity Status: Student",
+        "es": "Sexo: Hombres | Relación con la actividad: Estudiante"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Relación con la actividad: Ocupado/a": {
+        "en": "Sex: Male | Activity Status: Employed",
+        "es": "Sexo: Hombres | Relación con la actividad: Ocupado/a"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Relación con la actividad: Otra situación de inactividad": {
+        "en": "Sex: Male | Activity Status: Other Economic Inactivity",
+        "es": "Sexo: Hombres | Relación con la actividad: Otra situación de inactividad"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Relación con la actividad: Parado/a": {
+        "en": "Sex: Male | Activity Status: Unemployed",
+        "es": "Sexo: Hombres | Relación con la actividad: Parado/a"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Relación con la actividad: Perceptor/a pensión de incapacidad, jubilación, prejubilación": {
+        "en": "Sex: Male | Activity Status: Recipient of Disability, Retirement or Early Retirement Pension",
+        "es": "Sexo: Hombres | Relación con la actividad: Perceptor/a pensión de incapacidad, jubilación, prejubilación"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Relación con la actividad: Total": {
+        "en": "Sex: Male | Activity Status: All Activity Statuses",
+        "es": "Sexo: Hombres | Relación con la actividad: Total"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Relación con la actividad: Estudiante": {
+        "en": "Sex: Female | Activity Status: Student",
+        "es": "Sexo: Mujeres | Relación con la actividad: Estudiante"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Relación con la actividad: Ocupado/a": {
+        "en": "Sex: Female | Activity Status: Employed",
+        "es": "Sexo: Mujeres | Relación con la actividad: Ocupado/a"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Relación con la actividad: Otra situación de inactividad": {
+        "en": "Sex: Female | Activity Status: Other Economic Inactivity",
+        "es": "Sexo: Mujeres | Relación con la actividad: Otra situación de inactividad"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Relación con la actividad: Parado/a": {
+        "en": "Sex: Female | Activity Status: Unemployed",
+        "es": "Sexo: Mujeres | Relación con la actividad: Parado/a"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Relación con la actividad: Perceptor/a pensión de incapacidad, jubilación, prejubilación": {
+        "en": "Sex: Female | Activity Status: Recipient of Disability, Retirement or Early Retirement Pension",
+        "es": "Sexo: Mujeres | Relación con la actividad: Perceptor/a pensión de incapacidad, jubilación, prejubilación"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Relación con la actividad: Total": {
+        "en": "Sex: Female | Activity Status: All Activity Statuses",
+        "es": "Sexo: Mujeres | Relación con la actividad: Total"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Relación con la actividad: Estudiante": {
+        "en": "Sex: Both Sexes | Activity Status: Student",
+        "es": "Sexo: Total | Relación con la actividad: Estudiante"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Relación con la actividad: Ocupado/a": {
+        "en": "Sex: Both Sexes | Activity Status: Employed",
+        "es": "Sexo: Total | Relación con la actividad: Ocupado/a"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Relación con la actividad: Otra situación de inactividad": {
+        "en": "Sex: Both Sexes | Activity Status: Other Economic Inactivity",
+        "es": "Sexo: Total | Relación con la actividad: Otra situación de inactividad"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Relación con la actividad: Parado/a": {
+        "en": "Sex: Both Sexes | Activity Status: Unemployed",
+        "es": "Sexo: Total | Relación con la actividad: Parado/a"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Relación con la actividad: Perceptor/a pensión de incapacidad, jubilación, prejubilación": {
+        "en": "Sex: Both Sexes | Activity Status: Recipient of Disability, Retirement or Early Retirement Pension",
+        "es": "Sexo: Total | Relación con la actividad: Perceptor/a pensión de incapacidad, jubilación, prejubilación"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Relación con la actividad: Total": {
+        "en": "Sex: Both Sexes | Activity Status: All Activity Statuses",
+        "es": "Sexo: Total | Relación con la actividad: Total"
+      }
+    },
+    "employment_sector": {
+      "Total Nacional: Total Nacional | Sexo: Hombres | Actividad económica: Agricultura, ganadería y pesca": {
+        "en": "Sex: Male | Economic Activity: Agriculture, Livestock and Fishing",
+        "es": "Sexo: Hombres | Actividad económica: Agricultura, ganadería y pesca"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Actividad económica: Construcción": {
+        "en": "Sex: Male | Economic Activity: Construction",
+        "es": "Sexo: Hombres | Actividad económica: Construcción"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Actividad económica: Industria": {
+        "en": "Sex: Male | Economic Activity: Industry",
+        "es": "Sexo: Hombres | Actividad económica: Industria"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Actividad económica: No consta": {
+        "en": "Sex: Male | Economic Activity: Not Reported",
+        "es": "Sexo: Hombres | Actividad económica: No consta"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Actividad económica: Servicios": {
+        "en": "Sex: Male | Economic Activity: Services",
+        "es": "Sexo: Hombres | Actividad económica: Servicios"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Actividad económica: Total CNAE": {
+        "en": "Sex: Male | Economic Activity: All Economic Activities",
+        "es": "Sexo: Hombres | Actividad económica: Total CNAE"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Actividad económica: Agricultura, ganadería y pesca": {
+        "en": "Sex: Female | Economic Activity: Agriculture, Livestock and Fishing",
+        "es": "Sexo: Mujeres | Actividad económica: Agricultura, ganadería y pesca"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Actividad económica: Construcción": {
+        "en": "Sex: Female | Economic Activity: Construction",
+        "es": "Sexo: Mujeres | Actividad económica: Construcción"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Actividad económica: Industria": {
+        "en": "Sex: Female | Economic Activity: Industry",
+        "es": "Sexo: Mujeres | Actividad económica: Industria"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Actividad económica: No consta": {
+        "en": "Sex: Female | Economic Activity: Not Reported",
+        "es": "Sexo: Mujeres | Actividad económica: No consta"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Actividad económica: Servicios": {
+        "en": "Sex: Female | Economic Activity: Services",
+        "es": "Sexo: Mujeres | Actividad económica: Servicios"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Actividad económica: Total CNAE": {
+        "en": "Sex: Female | Economic Activity: All Economic Activities",
+        "es": "Sexo: Mujeres | Actividad económica: Total CNAE"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Actividad económica: Agricultura, ganadería y pesca": {
+        "en": "Sex: Both Sexes | Economic Activity: Agriculture, Livestock and Fishing",
+        "es": "Sexo: Total | Actividad económica: Agricultura, ganadería y pesca"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Actividad económica: Construcción": {
+        "en": "Sex: Both Sexes | Economic Activity: Construction",
+        "es": "Sexo: Total | Actividad económica: Construcción"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Actividad económica: Industria": {
+        "en": "Sex: Both Sexes | Economic Activity: Industry",
+        "es": "Sexo: Total | Actividad económica: Industria"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Actividad económica: No consta": {
+        "en": "Sex: Both Sexes | Economic Activity: Not Reported",
+        "es": "Sexo: Total | Actividad económica: No consta"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Actividad económica: Servicios": {
+        "en": "Sex: Both Sexes | Economic Activity: Services",
+        "es": "Sexo: Total | Actividad económica: Servicios"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Actividad económica: Total CNAE": {
+        "en": "Sex: Both Sexes | Economic Activity: All Economic Activities",
+        "es": "Sexo: Total | Actividad económica: Total CNAE"
+      }
+    },
+    "occupation": {
+      "Total Nacional: Total Nacional | Sexo: Hombres | Ocupación: Directores/gerentes y profesionales/técnicos de nivel medio o alto": {
+        "en": "Sex: Male | Occupation: Managers and Mid- or High-Level Professionals and Technicians",
+        "es": "Sexo: Hombres | Ocupación: Directores/gerentes y profesionales/técnicos de nivel medio o alto"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Ocupación: No consta": {
+        "en": "Sex: Male | Occupation: Not Reported",
+        "es": "Sexo: Hombres | Ocupación: No consta"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Ocupación: Ocupaciones elementales": {
+        "en": "Sex: Male | Occupation: Elementary Occupations",
+        "es": "Sexo: Hombres | Ocupación: Ocupaciones elementales"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Ocupación: Total": {
+        "en": "Sex: Male | Occupation: All Occupations",
+        "es": "Sexo: Hombres | Ocupación: Total"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Ocupación: Trabajadores cualificados y oficiales/operarios de nivel bajo": {
+        "en": "Sex: Male | Occupation: Skilled Workers and Lower-Level Tradespeople and Operators",
+        "es": "Sexo: Hombres | Ocupación: Trabajadores cualificados y oficiales/operarios de nivel bajo"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Ocupación: Directores/gerentes y profesionales/técnicos de nivel medio o alto": {
+        "en": "Sex: Female | Occupation: Managers and Mid- or High-Level Professionals and Technicians",
+        "es": "Sexo: Mujeres | Ocupación: Directores/gerentes y profesionales/técnicos de nivel medio o alto"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Ocupación: No consta": {
+        "en": "Sex: Female | Occupation: Not Reported",
+        "es": "Sexo: Mujeres | Ocupación: No consta"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Ocupación: Ocupaciones elementales": {
+        "en": "Sex: Female | Occupation: Elementary Occupations",
+        "es": "Sexo: Mujeres | Ocupación: Ocupaciones elementales"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Ocupación: Total": {
+        "en": "Sex: Female | Occupation: All Occupations",
+        "es": "Sexo: Mujeres | Ocupación: Total"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Ocupación: Trabajadores cualificados y oficiales/operarios de nivel bajo": {
+        "en": "Sex: Female | Occupation: Skilled Workers and Lower-Level Tradespeople and Operators",
+        "es": "Sexo: Mujeres | Ocupación: Trabajadores cualificados y oficiales/operarios de nivel bajo"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Ocupación: Directores/gerentes y profesionales/técnicos de nivel medio o alto": {
+        "en": "Sex: Both Sexes | Occupation: Managers and Mid- or High-Level Professionals and Technicians",
+        "es": "Sexo: Total | Ocupación: Directores/gerentes y profesionales/técnicos de nivel medio o alto"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Ocupación: No consta": {
+        "en": "Sex: Both Sexes | Occupation: Not Reported",
+        "es": "Sexo: Total | Ocupación: No consta"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Ocupación: Ocupaciones elementales": {
+        "en": "Sex: Both Sexes | Occupation: Elementary Occupations",
+        "es": "Sexo: Total | Ocupación: Ocupaciones elementales"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Ocupación: Total": {
+        "en": "Sex: Both Sexes | Occupation: All Occupations",
+        "es": "Sexo: Total | Ocupación: Total"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Ocupación: Trabajadores cualificados y oficiales/operarios de nivel bajo": {
+        "en": "Sex: Both Sexes | Occupation: Skilled Workers and Lower-Level Tradespeople and Operators",
+        "es": "Sexo: Total | Ocupación: Trabajadores cualificados y oficiales/operarios de nivel bajo"
+      }
+    },
+    "population_age": {
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: 100 y más años": {
+        "en": "Sex: Male | Age: 100 Years and Over",
+        "es": "Sexo: Hombres | Edad: 100 y más años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 0 a 4 años": {
+        "en": "Sex: Male | Age: 0–4 Years",
+        "es": "Sexo: Hombres | Edad: De 0 a 4 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 10 a 14 años": {
+        "en": "Sex: Male | Age: 10–14 Years",
+        "es": "Sexo: Hombres | Edad: De 10 a 14 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 15 a 19 años": {
+        "en": "Sex: Male | Age: 15–19 Years",
+        "es": "Sexo: Hombres | Edad: De 15 a 19 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 20 a 24 años": {
+        "en": "Sex: Male | Age: 20–24 Years",
+        "es": "Sexo: Hombres | Edad: De 20 a 24 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 25 a 29 años": {
+        "en": "Sex: Male | Age: 25–29 Years",
+        "es": "Sexo: Hombres | Edad: De 25 a 29 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 30 a 34 años": {
+        "en": "Sex: Male | Age: 30–34 Years",
+        "es": "Sexo: Hombres | Edad: De 30 a 34 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 35 a 39 años": {
+        "en": "Sex: Male | Age: 35–39 Years",
+        "es": "Sexo: Hombres | Edad: De 35 a 39 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 40 a 44 años": {
+        "en": "Sex: Male | Age: 40–44 Years",
+        "es": "Sexo: Hombres | Edad: De 40 a 44 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 45 a 49 años": {
+        "en": "Sex: Male | Age: 45–49 Years",
+        "es": "Sexo: Hombres | Edad: De 45 a 49 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 5 a 9 años": {
+        "en": "Sex: Male | Age: 5–9 Years",
+        "es": "Sexo: Hombres | Edad: De 5 a 9 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 50 a 54 años": {
+        "en": "Sex: Male | Age: 50–54 Years",
+        "es": "Sexo: Hombres | Edad: De 50 a 54 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 55 a 59 años": {
+        "en": "Sex: Male | Age: 55–59 Years",
+        "es": "Sexo: Hombres | Edad: De 55 a 59 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 60 a 64 años": {
+        "en": "Sex: Male | Age: 60–64 Years",
+        "es": "Sexo: Hombres | Edad: De 60 a 64 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 65 a 69 años": {
+        "en": "Sex: Male | Age: 65–69 Years",
+        "es": "Sexo: Hombres | Edad: De 65 a 69 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 70 a 74 años": {
+        "en": "Sex: Male | Age: 70–74 Years",
+        "es": "Sexo: Hombres | Edad: De 70 a 74 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 75 a 79 años": {
+        "en": "Sex: Male | Age: 75–79 Years",
+        "es": "Sexo: Hombres | Edad: De 75 a 79 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 80 a 84 años": {
+        "en": "Sex: Male | Age: 80–84 Years",
+        "es": "Sexo: Hombres | Edad: De 80 a 84 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 85 a 89 años": {
+        "en": "Sex: Male | Age: 85–89 Years",
+        "es": "Sexo: Hombres | Edad: De 85 a 89 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 90 a 94 años": {
+        "en": "Sex: Male | Age: 90–94 Years",
+        "es": "Sexo: Hombres | Edad: De 90 a 94 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: De 95 a 99 años": {
+        "en": "Sex: Male | Age: 95–99 Years",
+        "es": "Sexo: Hombres | Edad: De 95 a 99 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Edad: Todas las edades": {
+        "en": "Sex: Male | Age: All Ages",
+        "es": "Sexo: Hombres | Edad: Todas las edades"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: 100 y más años": {
+        "en": "Sex: Female | Age: 100 Years and Over",
+        "es": "Sexo: Mujeres | Edad: 100 y más años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 0 a 4 años": {
+        "en": "Sex: Female | Age: 0–4 Years",
+        "es": "Sexo: Mujeres | Edad: De 0 a 4 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 10 a 14 años": {
+        "en": "Sex: Female | Age: 10–14 Years",
+        "es": "Sexo: Mujeres | Edad: De 10 a 14 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 15 a 19 años": {
+        "en": "Sex: Female | Age: 15–19 Years",
+        "es": "Sexo: Mujeres | Edad: De 15 a 19 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 20 a 24 años": {
+        "en": "Sex: Female | Age: 20–24 Years",
+        "es": "Sexo: Mujeres | Edad: De 20 a 24 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 25 a 29 años": {
+        "en": "Sex: Female | Age: 25–29 Years",
+        "es": "Sexo: Mujeres | Edad: De 25 a 29 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 30 a 34 años": {
+        "en": "Sex: Female | Age: 30–34 Years",
+        "es": "Sexo: Mujeres | Edad: De 30 a 34 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 35 a 39 años": {
+        "en": "Sex: Female | Age: 35–39 Years",
+        "es": "Sexo: Mujeres | Edad: De 35 a 39 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 40 a 44 años": {
+        "en": "Sex: Female | Age: 40–44 Years",
+        "es": "Sexo: Mujeres | Edad: De 40 a 44 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 45 a 49 años": {
+        "en": "Sex: Female | Age: 45–49 Years",
+        "es": "Sexo: Mujeres | Edad: De 45 a 49 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 5 a 9 años": {
+        "en": "Sex: Female | Age: 5–9 Years",
+        "es": "Sexo: Mujeres | Edad: De 5 a 9 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 50 a 54 años": {
+        "en": "Sex: Female | Age: 50–54 Years",
+        "es": "Sexo: Mujeres | Edad: De 50 a 54 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 55 a 59 años": {
+        "en": "Sex: Female | Age: 55–59 Years",
+        "es": "Sexo: Mujeres | Edad: De 55 a 59 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 60 a 64 años": {
+        "en": "Sex: Female | Age: 60–64 Years",
+        "es": "Sexo: Mujeres | Edad: De 60 a 64 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 65 a 69 años": {
+        "en": "Sex: Female | Age: 65–69 Years",
+        "es": "Sexo: Mujeres | Edad: De 65 a 69 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 70 a 74 años": {
+        "en": "Sex: Female | Age: 70–74 Years",
+        "es": "Sexo: Mujeres | Edad: De 70 a 74 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 75 a 79 años": {
+        "en": "Sex: Female | Age: 75–79 Years",
+        "es": "Sexo: Mujeres | Edad: De 75 a 79 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 80 a 84 años": {
+        "en": "Sex: Female | Age: 80–84 Years",
+        "es": "Sexo: Mujeres | Edad: De 80 a 84 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 85 a 89 años": {
+        "en": "Sex: Female | Age: 85–89 Years",
+        "es": "Sexo: Mujeres | Edad: De 85 a 89 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 90 a 94 años": {
+        "en": "Sex: Female | Age: 90–94 Years",
+        "es": "Sexo: Mujeres | Edad: De 90 a 94 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: De 95 a 99 años": {
+        "en": "Sex: Female | Age: 95–99 Years",
+        "es": "Sexo: Mujeres | Edad: De 95 a 99 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Edad: Todas las edades": {
+        "en": "Sex: Female | Age: All Ages",
+        "es": "Sexo: Mujeres | Edad: Todas las edades"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: 100 y más años": {
+        "en": "Sex: Both Sexes | Age: 100 Years and Over",
+        "es": "Sexo: Total | Edad: 100 y más años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 0 a 4 años": {
+        "en": "Sex: Both Sexes | Age: 0–4 Years",
+        "es": "Sexo: Total | Edad: De 0 a 4 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 10 a 14 años": {
+        "en": "Sex: Both Sexes | Age: 10–14 Years",
+        "es": "Sexo: Total | Edad: De 10 a 14 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 15 a 19 años": {
+        "en": "Sex: Both Sexes | Age: 15–19 Years",
+        "es": "Sexo: Total | Edad: De 15 a 19 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 20 a 24 años": {
+        "en": "Sex: Both Sexes | Age: 20–24 Years",
+        "es": "Sexo: Total | Edad: De 20 a 24 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 25 a 29 años": {
+        "en": "Sex: Both Sexes | Age: 25–29 Years",
+        "es": "Sexo: Total | Edad: De 25 a 29 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 30 a 34 años": {
+        "en": "Sex: Both Sexes | Age: 30–34 Years",
+        "es": "Sexo: Total | Edad: De 30 a 34 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 35 a 39 años": {
+        "en": "Sex: Both Sexes | Age: 35–39 Years",
+        "es": "Sexo: Total | Edad: De 35 a 39 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 40 a 44 años": {
+        "en": "Sex: Both Sexes | Age: 40–44 Years",
+        "es": "Sexo: Total | Edad: De 40 a 44 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 45 a 49 años": {
+        "en": "Sex: Both Sexes | Age: 45–49 Years",
+        "es": "Sexo: Total | Edad: De 45 a 49 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 5 a 9 años": {
+        "en": "Sex: Both Sexes | Age: 5–9 Years",
+        "es": "Sexo: Total | Edad: De 5 a 9 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 50 a 54 años": {
+        "en": "Sex: Both Sexes | Age: 50–54 Years",
+        "es": "Sexo: Total | Edad: De 50 a 54 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 55 a 59 años": {
+        "en": "Sex: Both Sexes | Age: 55–59 Years",
+        "es": "Sexo: Total | Edad: De 55 a 59 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 60 a 64 años": {
+        "en": "Sex: Both Sexes | Age: 60–64 Years",
+        "es": "Sexo: Total | Edad: De 60 a 64 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 65 a 69 años": {
+        "en": "Sex: Both Sexes | Age: 65–69 Years",
+        "es": "Sexo: Total | Edad: De 65 a 69 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 70 a 74 años": {
+        "en": "Sex: Both Sexes | Age: 70–74 Years",
+        "es": "Sexo: Total | Edad: De 70 a 74 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 75 a 79 años": {
+        "en": "Sex: Both Sexes | Age: 75–79 Years",
+        "es": "Sexo: Total | Edad: De 75 a 79 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 80 a 84 años": {
+        "en": "Sex: Both Sexes | Age: 80–84 Years",
+        "es": "Sexo: Total | Edad: De 80 a 84 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 85 a 89 años": {
+        "en": "Sex: Both Sexes | Age: 85–89 Years",
+        "es": "Sexo: Total | Edad: De 85 a 89 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 90 a 94 años": {
+        "en": "Sex: Both Sexes | Age: 90–94 Years",
+        "es": "Sexo: Total | Edad: De 90 a 94 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: De 95 a 99 años": {
+        "en": "Sex: Both Sexes | Age: 95–99 Years",
+        "es": "Sexo: Total | Edad: De 95 a 99 años"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Edad: Todas las edades": {
+        "en": "Sex: Both Sexes | Age: All Ages",
+        "es": "Sexo: Total | Edad: Todas las edades"
+      }
+    },
+    "population_birthplace": {
+      "Total Nacional: Total Nacional | Sexo: Hombres | Lugar de nacimiento: España": {
+        "en": "Sex: Male | Place of Birth: Spain",
+        "es": "Sexo: Hombres | Lugar de nacimiento: España"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Lugar de nacimiento: Extranjero": {
+        "en": "Sex: Male | Place of Birth: Abroad",
+        "es": "Sexo: Hombres | Lugar de nacimiento: Extranjero"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Lugar de nacimiento: Total": {
+        "en": "Sex: Male | Place of Birth: All Places of Birth",
+        "es": "Sexo: Hombres | Lugar de nacimiento: Total"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Lugar de nacimiento: España": {
+        "en": "Sex: Female | Place of Birth: Spain",
+        "es": "Sexo: Mujeres | Lugar de nacimiento: España"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Lugar de nacimiento: Extranjero": {
+        "en": "Sex: Female | Place of Birth: Abroad",
+        "es": "Sexo: Mujeres | Lugar de nacimiento: Extranjero"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Lugar de nacimiento: Total": {
+        "en": "Sex: Female | Place of Birth: All Places of Birth",
+        "es": "Sexo: Mujeres | Lugar de nacimiento: Total"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Lugar de nacimiento: España": {
+        "en": "Sex: Both Sexes | Place of Birth: Spain",
+        "es": "Sexo: Total | Lugar de nacimiento: España"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Lugar de nacimiento: Extranjero": {
+        "en": "Sex: Both Sexes | Place of Birth: Abroad",
+        "es": "Sexo: Total | Lugar de nacimiento: Extranjero"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Lugar de nacimiento: Total": {
+        "en": "Sex: Both Sexes | Place of Birth: All Places of Birth",
+        "es": "Sexo: Total | Lugar de nacimiento: Total"
+      }
+    },
+    "population_nationality": {
+      "Total Nacional: Total Nacional | Sexo: Hombres | Nacionalidad: Española": {
+        "en": "Sex: Male | Nationality: Spanish",
+        "es": "Sexo: Hombres | Nacionalidad: Española"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Nacionalidad: Extranjera": {
+        "en": "Sex: Male | Nationality: Foreign",
+        "es": "Sexo: Hombres | Nacionalidad: Extranjera"
+      },
+      "Total Nacional: Total Nacional | Sexo: Hombres | Nacionalidad: Total": {
+        "en": "Sex: Male | Nationality: All Nationalities",
+        "es": "Sexo: Hombres | Nacionalidad: Total"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Nacionalidad: Española": {
+        "en": "Sex: Female | Nationality: Spanish",
+        "es": "Sexo: Mujeres | Nacionalidad: Española"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Nacionalidad: Extranjera": {
+        "en": "Sex: Female | Nationality: Foreign",
+        "es": "Sexo: Mujeres | Nacionalidad: Extranjera"
+      },
+      "Total Nacional: Total Nacional | Sexo: Mujeres | Nacionalidad: Total": {
+        "en": "Sex: Female | Nationality: All Nationalities",
+        "es": "Sexo: Mujeres | Nacionalidad: Total"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Nacionalidad: Española": {
+        "en": "Sex: Both Sexes | Nationality: Spanish",
+        "es": "Sexo: Total | Nacionalidad: Española"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Nacionalidad: Extranjera": {
+        "en": "Sex: Both Sexes | Nationality: Foreign",
+        "es": "Sexo: Total | Nacionalidad: Extranjera"
+      },
+      "Total Nacional: Total Nacional | Sexo: Total | Nacionalidad: Total": {
+        "en": "Sex: Both Sexes | Nationality: All Nationalities",
+        "es": "Sexo: Total | Nacionalidad: Total"
+      }
+    },
+    "income": {
+      "Media de la renta por unidad de consumo": {
+        "en": "Mean Equivalised Income",
+        "es": "Media de la renta por unidad de consumo"
+      },
+      "Mediana de la renta por unidad de consumo": {
+        "en": "Median Equivalised Income",
+        "es": "Mediana de la renta por unidad de consumo"
+      },
+      "Renta bruta media por hogar": {
+        "en": "Mean Gross Household Income",
+        "es": "Renta bruta media por hogar"
+      },
+      "Renta bruta media por persona": {
+        "en": "Mean Gross Income per Person",
+        "es": "Renta bruta media por persona"
+      },
+      "Renta neta media por hogar": {
+        "en": "Mean Net Household Income",
+        "es": "Renta neta media por hogar"
+      },
+      "Renta neta media por persona": {
+        "en": "Mean Net Income per Person",
+        "es": "Renta neta media por persona"
+      }
+    },
+    "income_demographics": {
+      "Edad media de la población": {
+        "en": "Mean Age of the Population",
+        "es": "Edad media de la población"
+      },
+      "Población": {
+        "en": "Population",
+        "es": "Población"
+      },
+      "Porcentaje de hogares unipersonales": {
+        "en": "Percentage of Single-Person Households",
+        "es": "Porcentaje de hogares unipersonales"
+      },
+      "Porcentaje de población de 65 y más años": {
+        "en": "Percentage of Population Aged 65 and Over",
+        "es": "Porcentaje de población de 65 y más años"
+      },
+      "Porcentaje de población española": {
+        "en": "Percentage of Population with Spanish Nationality",
+        "es": "Porcentaje de población española"
+      },
+      "Porcentaje de población menor de 18 años": {
+        "en": "Percentage of Population Under Age 18",
+        "es": "Porcentaje de población menor de 18 años"
+      },
+      "Tamaño medio del hogar": {
+        "en": "Average Household Size",
+        "es": "Tamaño medio del hogar"
+      }
+    },
+    "income_inequality": {
+      "Distribución de la renta P80/P20": {
+        "en": "Income Distribution P80/P20 Ratio",
+        "es": "Distribución de la renta P80/P20"
+      },
+      "Índice de Gini": {
+        "en": "Gini Index",
+        "es": "Índice de Gini"
+      }
+    },
+    "income_sources": {
+      "Fuente de ingreso: otras prestaciones": {
+        "en": "Source of Income: Other Benefits",
+        "es": "Fuente de ingreso: otras prestaciones"
+      },
+      "Fuente de ingreso: otros ingresos": {
+        "en": "Source of Income: Other Income",
+        "es": "Fuente de ingreso: otros ingresos"
+      },
+      "Fuente de ingreso: pensiones": {
+        "en": "Source of Income: Pensions",
+        "es": "Fuente de ingreso: pensiones"
+      },
+      "Fuente de ingreso: prestaciones por desempleo": {
+        "en": "Source of Income: Unemployment Benefits",
+        "es": "Fuente de ingreso: prestaciones por desempleo"
+      },
+      "Fuente de ingreso: salario": {
+        "en": "Source of Income: Wages and Salaries",
+        "es": "Fuente de ingreso: salario"
+      }
+    },
+    "migration_arrival_municipality": {
+      "Año de llegada a España: 2001-2010 | Sexo: Hombres | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: 2001–2010 | Sex: Male | Age: 65 Years and Over",
+        "es": "Año de llegada a España: 2001-2010 | Sexo: Hombres | Edad: 65 y más años"
+      },
+      "Año de llegada a España: 2001-2010 | Sexo: Hombres | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: 2001–2010 | Sex: Male | Age: 16–64 Years",
+        "es": "Año de llegada a España: 2001-2010 | Sexo: Hombres | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: 2001-2010 | Sexo: Hombres | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: 2001–2010 | Sex: Male | Age: Under 16 Years",
+        "es": "Año de llegada a España: 2001-2010 | Sexo: Hombres | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: 2001-2010 | Sexo: Hombres | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: 2001–2010 | Sex: Male | Age: All Ages",
+        "es": "Año de llegada a España: 2001-2010 | Sexo: Hombres | Edad: Todas las edades"
+      },
+      "Año de llegada a España: 2001-2010 | Sexo: Mujeres | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: 2001–2010 | Sex: Female | Age: 65 Years and Over",
+        "es": "Año de llegada a España: 2001-2010 | Sexo: Mujeres | Edad: 65 y más años"
+      },
+      "Año de llegada a España: 2001-2010 | Sexo: Mujeres | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: 2001–2010 | Sex: Female | Age: 16–64 Years",
+        "es": "Año de llegada a España: 2001-2010 | Sexo: Mujeres | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: 2001-2010 | Sexo: Mujeres | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: 2001–2010 | Sex: Female | Age: Under 16 Years",
+        "es": "Año de llegada a España: 2001-2010 | Sexo: Mujeres | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: 2001-2010 | Sexo: Mujeres | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: 2001–2010 | Sex: Female | Age: All Ages",
+        "es": "Año de llegada a España: 2001-2010 | Sexo: Mujeres | Edad: Todas las edades"
+      },
+      "Año de llegada a España: 2001-2010 | Sexo: Total | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: 2001–2010 | Sex: Both Sexes | Age: 65 Years and Over",
+        "es": "Año de llegada a España: 2001-2010 | Sexo: Total | Edad: 65 y más años"
+      },
+      "Año de llegada a España: 2001-2010 | Sexo: Total | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: 2001–2010 | Sex: Both Sexes | Age: 16–64 Years",
+        "es": "Año de llegada a España: 2001-2010 | Sexo: Total | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: 2001-2010 | Sexo: Total | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: 2001–2010 | Sex: Both Sexes | Age: Under 16 Years",
+        "es": "Año de llegada a España: 2001-2010 | Sexo: Total | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: 2001-2010 | Sexo: Total | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: 2001–2010 | Sex: Both Sexes | Age: All Ages",
+        "es": "Año de llegada a España: 2001-2010 | Sexo: Total | Edad: Todas las edades"
+      },
+      "Año de llegada a España: 2011-2020 | Sexo: Hombres | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: 2011–2020 | Sex: Male | Age: 65 Years and Over",
+        "es": "Año de llegada a España: 2011-2020 | Sexo: Hombres | Edad: 65 y más años"
+      },
+      "Año de llegada a España: 2011-2020 | Sexo: Hombres | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: 2011–2020 | Sex: Male | Age: 16–64 Years",
+        "es": "Año de llegada a España: 2011-2020 | Sexo: Hombres | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: 2011-2020 | Sexo: Hombres | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: 2011–2020 | Sex: Male | Age: Under 16 Years",
+        "es": "Año de llegada a España: 2011-2020 | Sexo: Hombres | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: 2011-2020 | Sexo: Hombres | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: 2011–2020 | Sex: Male | Age: All Ages",
+        "es": "Año de llegada a España: 2011-2020 | Sexo: Hombres | Edad: Todas las edades"
+      },
+      "Año de llegada a España: 2011-2020 | Sexo: Mujeres | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: 2011–2020 | Sex: Female | Age: 65 Years and Over",
+        "es": "Año de llegada a España: 2011-2020 | Sexo: Mujeres | Edad: 65 y más años"
+      },
+      "Año de llegada a España: 2011-2020 | Sexo: Mujeres | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: 2011–2020 | Sex: Female | Age: 16–64 Years",
+        "es": "Año de llegada a España: 2011-2020 | Sexo: Mujeres | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: 2011-2020 | Sexo: Mujeres | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: 2011–2020 | Sex: Female | Age: Under 16 Years",
+        "es": "Año de llegada a España: 2011-2020 | Sexo: Mujeres | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: 2011-2020 | Sexo: Mujeres | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: 2011–2020 | Sex: Female | Age: All Ages",
+        "es": "Año de llegada a España: 2011-2020 | Sexo: Mujeres | Edad: Todas las edades"
+      },
+      "Año de llegada a España: 2011-2020 | Sexo: Total | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: 2011–2020 | Sex: Both Sexes | Age: 65 Years and Over",
+        "es": "Año de llegada a España: 2011-2020 | Sexo: Total | Edad: 65 y más años"
+      },
+      "Año de llegada a España: 2011-2020 | Sexo: Total | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: 2011–2020 | Sex: Both Sexes | Age: 16–64 Years",
+        "es": "Año de llegada a España: 2011-2020 | Sexo: Total | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: 2011-2020 | Sexo: Total | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: 2011–2020 | Sex: Both Sexes | Age: Under 16 Years",
+        "es": "Año de llegada a España: 2011-2020 | Sexo: Total | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: 2011-2020 | Sexo: Total | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: 2011–2020 | Sex: Both Sexes | Age: All Ages",
+        "es": "Año de llegada a España: 2011-2020 | Sexo: Total | Edad: Todas las edades"
+      },
+      "Año de llegada a España: Antes de 2001 | Sexo: Hombres | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: Before 2001 | Sex: Male | Age: 65 Years and Over",
+        "es": "Año de llegada a España: Antes de 2001 | Sexo: Hombres | Edad: 65 y más años"
+      },
+      "Año de llegada a España: Antes de 2001 | Sexo: Hombres | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: Before 2001 | Sex: Male | Age: 16–64 Years",
+        "es": "Año de llegada a España: Antes de 2001 | Sexo: Hombres | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: Antes de 2001 | Sexo: Hombres | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: Before 2001 | Sex: Male | Age: Under 16 Years",
+        "es": "Año de llegada a España: Antes de 2001 | Sexo: Hombres | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: Antes de 2001 | Sexo: Hombres | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: Before 2001 | Sex: Male | Age: All Ages",
+        "es": "Año de llegada a España: Antes de 2001 | Sexo: Hombres | Edad: Todas las edades"
+      },
+      "Año de llegada a España: Antes de 2001 | Sexo: Mujeres | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: Before 2001 | Sex: Female | Age: 65 Years and Over",
+        "es": "Año de llegada a España: Antes de 2001 | Sexo: Mujeres | Edad: 65 y más años"
+      },
+      "Año de llegada a España: Antes de 2001 | Sexo: Mujeres | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: Before 2001 | Sex: Female | Age: 16–64 Years",
+        "es": "Año de llegada a España: Antes de 2001 | Sexo: Mujeres | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: Antes de 2001 | Sexo: Mujeres | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: Before 2001 | Sex: Female | Age: Under 16 Years",
+        "es": "Año de llegada a España: Antes de 2001 | Sexo: Mujeres | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: Antes de 2001 | Sexo: Mujeres | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: Before 2001 | Sex: Female | Age: All Ages",
+        "es": "Año de llegada a España: Antes de 2001 | Sexo: Mujeres | Edad: Todas las edades"
+      },
+      "Año de llegada a España: Antes de 2001 | Sexo: Total | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: Before 2001 | Sex: Both Sexes | Age: 65 Years and Over",
+        "es": "Año de llegada a España: Antes de 2001 | Sexo: Total | Edad: 65 y más años"
+      },
+      "Año de llegada a España: Antes de 2001 | Sexo: Total | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: Before 2001 | Sex: Both Sexes | Age: 16–64 Years",
+        "es": "Año de llegada a España: Antes de 2001 | Sexo: Total | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: Antes de 2001 | Sexo: Total | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: Before 2001 | Sex: Both Sexes | Age: Under 16 Years",
+        "es": "Año de llegada a España: Antes de 2001 | Sexo: Total | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: Antes de 2001 | Sexo: Total | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: Before 2001 | Sex: Both Sexes | Age: All Ages",
+        "es": "Año de llegada a España: Antes de 2001 | Sexo: Total | Edad: Todas las edades"
+      },
+      "Año de llegada a España: Después de 2020 | Sexo: Hombres | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: After 2020 | Sex: Male | Age: 65 Years and Over",
+        "es": "Año de llegada a España: Después de 2020 | Sexo: Hombres | Edad: 65 y más años"
+      },
+      "Año de llegada a España: Después de 2020 | Sexo: Hombres | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: After 2020 | Sex: Male | Age: 16–64 Years",
+        "es": "Año de llegada a España: Después de 2020 | Sexo: Hombres | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: Después de 2020 | Sexo: Hombres | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: After 2020 | Sex: Male | Age: Under 16 Years",
+        "es": "Año de llegada a España: Después de 2020 | Sexo: Hombres | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: Después de 2020 | Sexo: Hombres | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: After 2020 | Sex: Male | Age: All Ages",
+        "es": "Año de llegada a España: Después de 2020 | Sexo: Hombres | Edad: Todas las edades"
+      },
+      "Año de llegada a España: Después de 2020 | Sexo: Mujeres | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: After 2020 | Sex: Female | Age: 65 Years and Over",
+        "es": "Año de llegada a España: Después de 2020 | Sexo: Mujeres | Edad: 65 y más años"
+      },
+      "Año de llegada a España: Después de 2020 | Sexo: Mujeres | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: After 2020 | Sex: Female | Age: 16–64 Years",
+        "es": "Año de llegada a España: Después de 2020 | Sexo: Mujeres | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: Después de 2020 | Sexo: Mujeres | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: After 2020 | Sex: Female | Age: Under 16 Years",
+        "es": "Año de llegada a España: Después de 2020 | Sexo: Mujeres | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: Después de 2020 | Sexo: Mujeres | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: After 2020 | Sex: Female | Age: All Ages",
+        "es": "Año de llegada a España: Después de 2020 | Sexo: Mujeres | Edad: Todas las edades"
+      },
+      "Año de llegada a España: Después de 2020 | Sexo: Total | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: After 2020 | Sex: Both Sexes | Age: 65 Years and Over",
+        "es": "Año de llegada a España: Después de 2020 | Sexo: Total | Edad: 65 y más años"
+      },
+      "Año de llegada a España: Después de 2020 | Sexo: Total | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: After 2020 | Sex: Both Sexes | Age: 16–64 Years",
+        "es": "Año de llegada a España: Después de 2020 | Sexo: Total | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: Después de 2020 | Sexo: Total | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: After 2020 | Sex: Both Sexes | Age: Under 16 Years",
+        "es": "Año de llegada a España: Después de 2020 | Sexo: Total | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: Después de 2020 | Sexo: Total | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: After 2020 | Sex: Both Sexes | Age: All Ages",
+        "es": "Año de llegada a España: Después de 2020 | Sexo: Total | Edad: Todas las edades"
+      },
+      "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Hombres | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: Not Applicable: Always Lived in Spain | Sex: Male | Age: 65 Years and Over",
+        "es": "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Hombres | Edad: 65 y más años"
+      },
+      "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Hombres | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: Not Applicable: Always Lived in Spain | Sex: Male | Age: 16–64 Years",
+        "es": "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Hombres | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Hombres | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: Not Applicable: Always Lived in Spain | Sex: Male | Age: Under 16 Years",
+        "es": "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Hombres | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Hombres | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: Not Applicable: Always Lived in Spain | Sex: Male | Age: All Ages",
+        "es": "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Hombres | Edad: Todas las edades"
+      },
+      "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Mujeres | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: Not Applicable: Always Lived in Spain | Sex: Female | Age: 65 Years and Over",
+        "es": "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Mujeres | Edad: 65 y más años"
+      },
+      "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Mujeres | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: Not Applicable: Always Lived in Spain | Sex: Female | Age: 16–64 Years",
+        "es": "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Mujeres | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Mujeres | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: Not Applicable: Always Lived in Spain | Sex: Female | Age: Under 16 Years",
+        "es": "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Mujeres | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Mujeres | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: Not Applicable: Always Lived in Spain | Sex: Female | Age: All Ages",
+        "es": "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Mujeres | Edad: Todas las edades"
+      },
+      "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Total | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: Not Applicable: Always Lived in Spain | Sex: Both Sexes | Age: 65 Years and Over",
+        "es": "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Total | Edad: 65 y más años"
+      },
+      "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Total | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: Not Applicable: Always Lived in Spain | Sex: Both Sexes | Age: 16–64 Years",
+        "es": "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Total | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Total | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: Not Applicable: Always Lived in Spain | Sex: Both Sexes | Age: Under 16 Years",
+        "es": "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Total | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Total | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: Not Applicable: Always Lived in Spain | Sex: Both Sexes | Age: All Ages",
+        "es": "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Total | Edad: Todas las edades"
+      },
+      "Año de llegada a España: Total | Sexo: Hombres | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: All Arrival Categories | Sex: Male | Age: 65 Years and Over",
+        "es": "Año de llegada a España: Total | Sexo: Hombres | Edad: 65 y más años"
+      },
+      "Año de llegada a España: Total | Sexo: Hombres | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: All Arrival Categories | Sex: Male | Age: 16–64 Years",
+        "es": "Año de llegada a España: Total | Sexo: Hombres | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: Total | Sexo: Hombres | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: All Arrival Categories | Sex: Male | Age: Under 16 Years",
+        "es": "Año de llegada a España: Total | Sexo: Hombres | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: Total | Sexo: Hombres | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: All Arrival Categories | Sex: Male | Age: All Ages",
+        "es": "Año de llegada a España: Total | Sexo: Hombres | Edad: Todas las edades"
+      },
+      "Año de llegada a España: Total | Sexo: Mujeres | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: All Arrival Categories | Sex: Female | Age: 65 Years and Over",
+        "es": "Año de llegada a España: Total | Sexo: Mujeres | Edad: 65 y más años"
+      },
+      "Año de llegada a España: Total | Sexo: Mujeres | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: All Arrival Categories | Sex: Female | Age: 16–64 Years",
+        "es": "Año de llegada a España: Total | Sexo: Mujeres | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: Total | Sexo: Mujeres | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: All Arrival Categories | Sex: Female | Age: Under 16 Years",
+        "es": "Año de llegada a España: Total | Sexo: Mujeres | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: Total | Sexo: Mujeres | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: All Arrival Categories | Sex: Female | Age: All Ages",
+        "es": "Año de llegada a España: Total | Sexo: Mujeres | Edad: Todas las edades"
+      },
+      "Año de llegada a España: Total | Sexo: Total | Edad: 65 y más años": {
+        "en": "Year of Arrival in Spain: All Arrival Categories | Sex: Both Sexes | Age: 65 Years and Over",
+        "es": "Año de llegada a España: Total | Sexo: Total | Edad: 65 y más años"
+      },
+      "Año de llegada a España: Total | Sexo: Total | Edad: De 16 a 64 años": {
+        "en": "Year of Arrival in Spain: All Arrival Categories | Sex: Both Sexes | Age: 16–64 Years",
+        "es": "Año de llegada a España: Total | Sexo: Total | Edad: De 16 a 64 años"
+      },
+      "Año de llegada a España: Total | Sexo: Total | Edad: Menos de 16 años": {
+        "en": "Year of Arrival in Spain: All Arrival Categories | Sex: Both Sexes | Age: Under 16 Years",
+        "es": "Año de llegada a España: Total | Sexo: Total | Edad: Menos de 16 años"
+      },
+      "Año de llegada a España: Total | Sexo: Total | Edad: Todas las edades": {
+        "en": "Year of Arrival in Spain: All Arrival Categories | Sex: Both Sexes | Age: All Ages",
+        "es": "Año de llegada a España: Total | Sexo: Total | Edad: Todas las edades"
+      }
+    },
+    "migration_arrival_section": {
+      "Total Nacional: Total Nacional | Año de llegada a España: 2001-2010 | Sexo: Hombres": {
+        "en": "Year of Arrival in Spain: 2001–2010 | Sex: Male",
+        "es": "Año de llegada a España: 2001-2010 | Sexo: Hombres"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: 2001-2010 | Sexo: Mujeres": {
+        "en": "Year of Arrival in Spain: 2001–2010 | Sex: Female",
+        "es": "Año de llegada a España: 2001-2010 | Sexo: Mujeres"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: 2001-2010 | Sexo: Total": {
+        "en": "Year of Arrival in Spain: 2001–2010 | Sex: Both Sexes",
+        "es": "Año de llegada a España: 2001-2010 | Sexo: Total"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: 2011-2020 | Sexo: Hombres": {
+        "en": "Year of Arrival in Spain: 2011–2020 | Sex: Male",
+        "es": "Año de llegada a España: 2011-2020 | Sexo: Hombres"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: 2011-2020 | Sexo: Mujeres": {
+        "en": "Year of Arrival in Spain: 2011–2020 | Sex: Female",
+        "es": "Año de llegada a España: 2011-2020 | Sexo: Mujeres"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: 2011-2020 | Sexo: Total": {
+        "en": "Year of Arrival in Spain: 2011–2020 | Sex: Both Sexes",
+        "es": "Año de llegada a España: 2011-2020 | Sexo: Total"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: Antes de 2001 | Sexo: Hombres": {
+        "en": "Year of Arrival in Spain: Before 2001 | Sex: Male",
+        "es": "Año de llegada a España: Antes de 2001 | Sexo: Hombres"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: Antes de 2001 | Sexo: Mujeres": {
+        "en": "Year of Arrival in Spain: Before 2001 | Sex: Female",
+        "es": "Año de llegada a España: Antes de 2001 | Sexo: Mujeres"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: Antes de 2001 | Sexo: Total": {
+        "en": "Year of Arrival in Spain: Before 2001 | Sex: Both Sexes",
+        "es": "Año de llegada a España: Antes de 2001 | Sexo: Total"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: Después de 2020 | Sexo: Hombres": {
+        "en": "Year of Arrival in Spain: After 2020 | Sex: Male",
+        "es": "Año de llegada a España: Después de 2020 | Sexo: Hombres"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: Después de 2020 | Sexo: Mujeres": {
+        "en": "Year of Arrival in Spain: After 2020 | Sex: Female",
+        "es": "Año de llegada a España: Después de 2020 | Sexo: Mujeres"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: Después de 2020 | Sexo: Total": {
+        "en": "Year of Arrival in Spain: After 2020 | Sex: Both Sexes",
+        "es": "Año de llegada a España: Después de 2020 | Sexo: Total"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Hombres": {
+        "en": "Year of Arrival in Spain: Not Applicable: Always Lived in Spain | Sex: Male",
+        "es": "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Hombres"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Mujeres": {
+        "en": "Year of Arrival in Spain: Not Applicable: Always Lived in Spain | Sex: Female",
+        "es": "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Mujeres"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Total": {
+        "en": "Year of Arrival in Spain: Not Applicable: Always Lived in Spain | Sex: Both Sexes",
+        "es": "Año de llegada a España: No aplicable: siempre ha vivido en España | Sexo: Total"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: Total | Sexo: Hombres": {
+        "en": "Year of Arrival in Spain: All Arrival Categories | Sex: Male",
+        "es": "Año de llegada a España: Total | Sexo: Hombres"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: Total | Sexo: Mujeres": {
+        "en": "Year of Arrival in Spain: All Arrival Categories | Sex: Female",
+        "es": "Año de llegada a España: Total | Sexo: Mujeres"
+      },
+      "Total Nacional: Total Nacional | Año de llegada a España: Total | Sexo: Total": {
+        "en": "Year of Arrival in Spain: All Arrival Categories | Sex: Both Sexes",
+        "es": "Año de llegada a España: Total | Sexo: Total"
+      }
+    },
+    "migration_previous_residence": {
+      "Residencia anterior: No consta la residencia anterior | Sexo: Hombres | Edad: 65 y más años": {
+        "en": "Previous Residence: Previous Residence Not Reported | Sex: Male | Age: 65 Years and Over",
+        "es": "Residencia anterior: No consta la residencia anterior | Sexo: Hombres | Edad: 65 y más años"
+      },
+      "Residencia anterior: No consta la residencia anterior | Sexo: Hombres | Edad: De 16 a 64 años": {
+        "en": "Previous Residence: Previous Residence Not Reported | Sex: Male | Age: 16–64 Years",
+        "es": "Residencia anterior: No consta la residencia anterior | Sexo: Hombres | Edad: De 16 a 64 años"
+      },
+      "Residencia anterior: No consta la residencia anterior | Sexo: Hombres | Edad: Menos de 16 años": {
+        "en": "Previous Residence: Previous Residence Not Reported | Sex: Male | Age: Under 16 Years",
+        "es": "Residencia anterior: No consta la residencia anterior | Sexo: Hombres | Edad: Menos de 16 años"
+      },
+      "Residencia anterior: No consta la residencia anterior | Sexo: Hombres | Edad: Todas las edades": {
+        "en": "Previous Residence: Previous Residence Not Reported | Sex: Male | Age: All Ages",
+        "es": "Residencia anterior: No consta la residencia anterior | Sexo: Hombres | Edad: Todas las edades"
+      },
+      "Residencia anterior: No consta la residencia anterior | Sexo: Mujeres | Edad: 65 y más años": {
+        "en": "Previous Residence: Previous Residence Not Reported | Sex: Female | Age: 65 Years and Over",
+        "es": "Residencia anterior: No consta la residencia anterior | Sexo: Mujeres | Edad: 65 y más años"
+      },
+      "Residencia anterior: No consta la residencia anterior | Sexo: Mujeres | Edad: De 16 a 64 años": {
+        "en": "Previous Residence: Previous Residence Not Reported | Sex: Female | Age: 16–64 Years",
+        "es": "Residencia anterior: No consta la residencia anterior | Sexo: Mujeres | Edad: De 16 a 64 años"
+      },
+      "Residencia anterior: No consta la residencia anterior | Sexo: Mujeres | Edad: Menos de 16 años": {
+        "en": "Previous Residence: Previous Residence Not Reported | Sex: Female | Age: Under 16 Years",
+        "es": "Residencia anterior: No consta la residencia anterior | Sexo: Mujeres | Edad: Menos de 16 años"
+      },
+      "Residencia anterior: No consta la residencia anterior | Sexo: Mujeres | Edad: Todas las edades": {
+        "en": "Previous Residence: Previous Residence Not Reported | Sex: Female | Age: All Ages",
+        "es": "Residencia anterior: No consta la residencia anterior | Sexo: Mujeres | Edad: Todas las edades"
+      },
+      "Residencia anterior: No consta la residencia anterior | Sexo: Total | Edad: 65 y más años": {
+        "en": "Previous Residence: Previous Residence Not Reported | Sex: Both Sexes | Age: 65 Years and Over",
+        "es": "Residencia anterior: No consta la residencia anterior | Sexo: Total | Edad: 65 y más años"
+      },
+      "Residencia anterior: No consta la residencia anterior | Sexo: Total | Edad: De 16 a 64 años": {
+        "en": "Previous Residence: Previous Residence Not Reported | Sex: Both Sexes | Age: 16–64 Years",
+        "es": "Residencia anterior: No consta la residencia anterior | Sexo: Total | Edad: De 16 a 64 años"
+      },
+      "Residencia anterior: No consta la residencia anterior | Sexo: Total | Edad: Menos de 16 años": {
+        "en": "Previous Residence: Previous Residence Not Reported | Sex: Both Sexes | Age: Under 16 Years",
+        "es": "Residencia anterior: No consta la residencia anterior | Sexo: Total | Edad: Menos de 16 años"
+      },
+      "Residencia anterior: No consta la residencia anterior | Sexo: Total | Edad: Todas las edades": {
+        "en": "Previous Residence: Previous Residence Not Reported | Sex: Both Sexes | Age: All Ages",
+        "es": "Residencia anterior: No consta la residencia anterior | Sexo: Total | Edad: Todas las edades"
+      },
+      "Residencia anterior: Residía en el extranjero | Sexo: Hombres | Edad: 65 y más años": {
+        "en": "Previous Residence: Previously Lived Abroad | Sex: Male | Age: 65 Years and Over",
+        "es": "Residencia anterior: Residía en el extranjero | Sexo: Hombres | Edad: 65 y más años"
+      },
+      "Residencia anterior: Residía en el extranjero | Sexo: Hombres | Edad: De 16 a 64 años": {
+        "en": "Previous Residence: Previously Lived Abroad | Sex: Male | Age: 16–64 Years",
+        "es": "Residencia anterior: Residía en el extranjero | Sexo: Hombres | Edad: De 16 a 64 años"
+      },
+      "Residencia anterior: Residía en el extranjero | Sexo: Hombres | Edad: Menos de 16 años": {
+        "en": "Previous Residence: Previously Lived Abroad | Sex: Male | Age: Under 16 Years",
+        "es": "Residencia anterior: Residía en el extranjero | Sexo: Hombres | Edad: Menos de 16 años"
+      },
+      "Residencia anterior: Residía en el extranjero | Sexo: Hombres | Edad: Todas las edades": {
+        "en": "Previous Residence: Previously Lived Abroad | Sex: Male | Age: All Ages",
+        "es": "Residencia anterior: Residía en el extranjero | Sexo: Hombres | Edad: Todas las edades"
+      },
+      "Residencia anterior: Residía en el extranjero | Sexo: Mujeres | Edad: 65 y más años": {
+        "en": "Previous Residence: Previously Lived Abroad | Sex: Female | Age: 65 Years and Over",
+        "es": "Residencia anterior: Residía en el extranjero | Sexo: Mujeres | Edad: 65 y más años"
+      },
+      "Residencia anterior: Residía en el extranjero | Sexo: Mujeres | Edad: De 16 a 64 años": {
+        "en": "Previous Residence: Previously Lived Abroad | Sex: Female | Age: 16–64 Years",
+        "es": "Residencia anterior: Residía en el extranjero | Sexo: Mujeres | Edad: De 16 a 64 años"
+      },
+      "Residencia anterior: Residía en el extranjero | Sexo: Mujeres | Edad: Menos de 16 años": {
+        "en": "Previous Residence: Previously Lived Abroad | Sex: Female | Age: Under 16 Years",
+        "es": "Residencia anterior: Residía en el extranjero | Sexo: Mujeres | Edad: Menos de 16 años"
+      },
+      "Residencia anterior: Residía en el extranjero | Sexo: Mujeres | Edad: Todas las edades": {
+        "en": "Previous Residence: Previously Lived Abroad | Sex: Female | Age: All Ages",
+        "es": "Residencia anterior: Residía en el extranjero | Sexo: Mujeres | Edad: Todas las edades"
+      },
+      "Residencia anterior: Residía en el extranjero | Sexo: Total | Edad: 65 y más años": {
+        "en": "Previous Residence: Previously Lived Abroad | Sex: Both Sexes | Age: 65 Years and Over",
+        "es": "Residencia anterior: Residía en el extranjero | Sexo: Total | Edad: 65 y más años"
+      },
+      "Residencia anterior: Residía en el extranjero | Sexo: Total | Edad: De 16 a 64 años": {
+        "en": "Previous Residence: Previously Lived Abroad | Sex: Both Sexes | Age: 16–64 Years",
+        "es": "Residencia anterior: Residía en el extranjero | Sexo: Total | Edad: De 16 a 64 años"
+      },
+      "Residencia anterior: Residía en el extranjero | Sexo: Total | Edad: Menos de 16 años": {
+        "en": "Previous Residence: Previously Lived Abroad | Sex: Both Sexes | Age: Under 16 Years",
+        "es": "Residencia anterior: Residía en el extranjero | Sexo: Total | Edad: Menos de 16 años"
+      },
+      "Residencia anterior: Residía en el extranjero | Sexo: Total | Edad: Todas las edades": {
+        "en": "Previous Residence: Previously Lived Abroad | Sex: Both Sexes | Age: All Ages",
+        "es": "Residencia anterior: Residía en el extranjero | Sexo: Total | Edad: Todas las edades"
+      },
+      "Residencia anterior: Residía en otro municipio | Sexo: Hombres | Edad: 65 y más años": {
+        "en": "Previous Residence: Previously Lived in Another Municipality | Sex: Male | Age: 65 Years and Over",
+        "es": "Residencia anterior: Residía en otro municipio | Sexo: Hombres | Edad: 65 y más años"
+      },
+      "Residencia anterior: Residía en otro municipio | Sexo: Hombres | Edad: De 16 a 64 años": {
+        "en": "Previous Residence: Previously Lived in Another Municipality | Sex: Male | Age: 16–64 Years",
+        "es": "Residencia anterior: Residía en otro municipio | Sexo: Hombres | Edad: De 16 a 64 años"
+      },
+      "Residencia anterior: Residía en otro municipio | Sexo: Hombres | Edad: Menos de 16 años": {
+        "en": "Previous Residence: Previously Lived in Another Municipality | Sex: Male | Age: Under 16 Years",
+        "es": "Residencia anterior: Residía en otro municipio | Sexo: Hombres | Edad: Menos de 16 años"
+      },
+      "Residencia anterior: Residía en otro municipio | Sexo: Hombres | Edad: Todas las edades": {
+        "en": "Previous Residence: Previously Lived in Another Municipality | Sex: Male | Age: All Ages",
+        "es": "Residencia anterior: Residía en otro municipio | Sexo: Hombres | Edad: Todas las edades"
+      },
+      "Residencia anterior: Residía en otro municipio | Sexo: Mujeres | Edad: 65 y más años": {
+        "en": "Previous Residence: Previously Lived in Another Municipality | Sex: Female | Age: 65 Years and Over",
+        "es": "Residencia anterior: Residía en otro municipio | Sexo: Mujeres | Edad: 65 y más años"
+      },
+      "Residencia anterior: Residía en otro municipio | Sexo: Mujeres | Edad: De 16 a 64 años": {
+        "en": "Previous Residence: Previously Lived in Another Municipality | Sex: Female | Age: 16–64 Years",
+        "es": "Residencia anterior: Residía en otro municipio | Sexo: Mujeres | Edad: De 16 a 64 años"
+      },
+      "Residencia anterior: Residía en otro municipio | Sexo: Mujeres | Edad: Menos de 16 años": {
+        "en": "Previous Residence: Previously Lived in Another Municipality | Sex: Female | Age: Under 16 Years",
+        "es": "Residencia anterior: Residía en otro municipio | Sexo: Mujeres | Edad: Menos de 16 años"
+      },
+      "Residencia anterior: Residía en otro municipio | Sexo: Mujeres | Edad: Todas las edades": {
+        "en": "Previous Residence: Previously Lived in Another Municipality | Sex: Female | Age: All Ages",
+        "es": "Residencia anterior: Residía en otro municipio | Sexo: Mujeres | Edad: Todas las edades"
+      },
+      "Residencia anterior: Residía en otro municipio | Sexo: Total | Edad: 65 y más años": {
+        "en": "Previous Residence: Previously Lived in Another Municipality | Sex: Both Sexes | Age: 65 Years and Over",
+        "es": "Residencia anterior: Residía en otro municipio | Sexo: Total | Edad: 65 y más años"
+      },
+      "Residencia anterior: Residía en otro municipio | Sexo: Total | Edad: De 16 a 64 años": {
+        "en": "Previous Residence: Previously Lived in Another Municipality | Sex: Both Sexes | Age: 16–64 Years",
+        "es": "Residencia anterior: Residía en otro municipio | Sexo: Total | Edad: De 16 a 64 años"
+      },
+      "Residencia anterior: Residía en otro municipio | Sexo: Total | Edad: Menos de 16 años": {
+        "en": "Previous Residence: Previously Lived in Another Municipality | Sex: Both Sexes | Age: Under 16 Years",
+        "es": "Residencia anterior: Residía en otro municipio | Sexo: Total | Edad: Menos de 16 años"
+      },
+      "Residencia anterior: Residía en otro municipio | Sexo: Total | Edad: Todas las edades": {
+        "en": "Previous Residence: Previously Lived in Another Municipality | Sex: Both Sexes | Age: All Ages",
+        "es": "Residencia anterior: Residía en otro municipio | Sexo: Total | Edad: Todas las edades"
+      },
+      "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Hombres | Edad: 65 y más años": {
+        "en": "Previous Residence: Always Lived in the Same Municipality | Sex: Male | Age: 65 Years and Over",
+        "es": "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Hombres | Edad: 65 y más años"
+      },
+      "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Hombres | Edad: De 16 a 64 años": {
+        "en": "Previous Residence: Always Lived in the Same Municipality | Sex: Male | Age: 16–64 Years",
+        "es": "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Hombres | Edad: De 16 a 64 años"
+      },
+      "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Hombres | Edad: Menos de 16 años": {
+        "en": "Previous Residence: Always Lived in the Same Municipality | Sex: Male | Age: Under 16 Years",
+        "es": "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Hombres | Edad: Menos de 16 años"
+      },
+      "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Hombres | Edad: Todas las edades": {
+        "en": "Previous Residence: Always Lived in the Same Municipality | Sex: Male | Age: All Ages",
+        "es": "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Hombres | Edad: Todas las edades"
+      },
+      "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Mujeres | Edad: 65 y más años": {
+        "en": "Previous Residence: Always Lived in the Same Municipality | Sex: Female | Age: 65 Years and Over",
+        "es": "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Mujeres | Edad: 65 y más años"
+      },
+      "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Mujeres | Edad: De 16 a 64 años": {
+        "en": "Previous Residence: Always Lived in the Same Municipality | Sex: Female | Age: 16–64 Years",
+        "es": "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Mujeres | Edad: De 16 a 64 años"
+      },
+      "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Mujeres | Edad: Menos de 16 años": {
+        "en": "Previous Residence: Always Lived in the Same Municipality | Sex: Female | Age: Under 16 Years",
+        "es": "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Mujeres | Edad: Menos de 16 años"
+      },
+      "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Mujeres | Edad: Todas las edades": {
+        "en": "Previous Residence: Always Lived in the Same Municipality | Sex: Female | Age: All Ages",
+        "es": "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Mujeres | Edad: Todas las edades"
+      },
+      "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Total | Edad: 65 y más años": {
+        "en": "Previous Residence: Always Lived in the Same Municipality | Sex: Both Sexes | Age: 65 Years and Over",
+        "es": "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Total | Edad: 65 y más años"
+      },
+      "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Total | Edad: De 16 a 64 años": {
+        "en": "Previous Residence: Always Lived in the Same Municipality | Sex: Both Sexes | Age: 16–64 Years",
+        "es": "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Total | Edad: De 16 a 64 años"
+      },
+      "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Total | Edad: Menos de 16 años": {
+        "en": "Previous Residence: Always Lived in the Same Municipality | Sex: Both Sexes | Age: Under 16 Years",
+        "es": "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Total | Edad: Menos de 16 años"
+      },
+      "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Total | Edad: Todas las edades": {
+        "en": "Previous Residence: Always Lived in the Same Municipality | Sex: Both Sexes | Age: All Ages",
+        "es": "Residencia anterior: Siempre ha residido en el mismo municipio | Sexo: Total | Edad: Todas las edades"
+      },
+      "Residencia anterior: Total | Sexo: Hombres | Edad: 65 y más años": {
+        "en": "Previous Residence: All Previous Residence Categories | Sex: Male | Age: 65 Years and Over",
+        "es": "Residencia anterior: Total | Sexo: Hombres | Edad: 65 y más años"
+      },
+      "Residencia anterior: Total | Sexo: Hombres | Edad: De 16 a 64 años": {
+        "en": "Previous Residence: All Previous Residence Categories | Sex: Male | Age: 16–64 Years",
+        "es": "Residencia anterior: Total | Sexo: Hombres | Edad: De 16 a 64 años"
+      },
+      "Residencia anterior: Total | Sexo: Hombres | Edad: Menos de 16 años": {
+        "en": "Previous Residence: All Previous Residence Categories | Sex: Male | Age: Under 16 Years",
+        "es": "Residencia anterior: Total | Sexo: Hombres | Edad: Menos de 16 años"
+      },
+      "Residencia anterior: Total | Sexo: Hombres | Edad: Todas las edades": {
+        "en": "Previous Residence: All Previous Residence Categories | Sex: Male | Age: All Ages",
+        "es": "Residencia anterior: Total | Sexo: Hombres | Edad: Todas las edades"
+      },
+      "Residencia anterior: Total | Sexo: Mujeres | Edad: 65 y más años": {
+        "en": "Previous Residence: All Previous Residence Categories | Sex: Female | Age: 65 Years and Over",
+        "es": "Residencia anterior: Total | Sexo: Mujeres | Edad: 65 y más años"
+      },
+      "Residencia anterior: Total | Sexo: Mujeres | Edad: De 16 a 64 años": {
+        "en": "Previous Residence: All Previous Residence Categories | Sex: Female | Age: 16–64 Years",
+        "es": "Residencia anterior: Total | Sexo: Mujeres | Edad: De 16 a 64 años"
+      },
+      "Residencia anterior: Total | Sexo: Mujeres | Edad: Menos de 16 años": {
+        "en": "Previous Residence: All Previous Residence Categories | Sex: Female | Age: Under 16 Years",
+        "es": "Residencia anterior: Total | Sexo: Mujeres | Edad: Menos de 16 años"
+      },
+      "Residencia anterior: Total | Sexo: Mujeres | Edad: Todas las edades": {
+        "en": "Previous Residence: All Previous Residence Categories | Sex: Female | Age: All Ages",
+        "es": "Residencia anterior: Total | Sexo: Mujeres | Edad: Todas las edades"
+      },
+      "Residencia anterior: Total | Sexo: Total | Edad: 65 y más años": {
+        "en": "Previous Residence: All Previous Residence Categories | Sex: Both Sexes | Age: 65 Years and Over",
+        "es": "Residencia anterior: Total | Sexo: Total | Edad: 65 y más años"
+      },
+      "Residencia anterior: Total | Sexo: Total | Edad: De 16 a 64 años": {
+        "en": "Previous Residence: All Previous Residence Categories | Sex: Both Sexes | Age: 16–64 Years",
+        "es": "Residencia anterior: Total | Sexo: Total | Edad: De 16 a 64 años"
+      },
+      "Residencia anterior: Total | Sexo: Total | Edad: Menos de 16 años": {
+        "en": "Previous Residence: All Previous Residence Categories | Sex: Both Sexes | Age: Under 16 Years",
+        "es": "Residencia anterior: Total | Sexo: Total | Edad: Menos de 16 años"
+      },
+      "Residencia anterior: Total | Sexo: Total | Edad: Todas las edades": {
+        "en": "Previous Residence: All Previous Residence Categories | Sex: Both Sexes | Age: All Ages",
+        "es": "Residencia anterior: Total | Sexo: Total | Edad: Todas las edades"
+      }
+    },
+    "building_construction": {
+      "Edificios por año de construcción más antiguo registrado — Secciones censales": {
+        "en": "Buildings by Earliest Recorded Construction Year — Census Sections",
+        "es": "Edificios por año de construcción más antiguo registrado — Secciones censales"
+      },
+      "Edificios por año de construcción más antiguo registrado — Distritos censales": {
+        "en": "Buildings by Earliest Recorded Construction Year — Census Districts",
+        "es": "Edificios por año de construcción más antiguo registrado — Distritos censales"
+      }
+    },
+    "building_stock": {
+      "Edificios registrados — Secciones censales": {
+        "en": "Recorded Buildings — Census Sections",
+        "es": "Edificios registrados — Secciones censales"
+      },
+      "Superficie media de huella de edificio — Secciones censales": {
+        "en": "Mean Building Footprint Area — Census Sections",
+        "es": "Superficie media de huella de edificio — Secciones censales"
+      },
+      "Edificios sin año de construcción conocido — Secciones censales": {
+        "en": "Buildings with Unknown Construction Year — Census Sections",
+        "es": "Edificios sin año de construcción conocido — Secciones censales"
+      },
+      "Edificios registrados: Antes de 1950 — Secciones censales": {
+        "en": "Recorded Buildings: Before 1950 — Census Sections",
+        "es": "Edificios registrados: Antes de 1950 — Secciones censales"
+      },
+      "Edificios registrados: 1950–1979 — Secciones censales": {
+        "en": "Recorded Buildings: 1950–1979 — Census Sections",
+        "es": "Edificios registrados: 1950–1979 — Secciones censales"
+      },
+      "Edificios registrados: 1980–1999 — Secciones censales": {
+        "en": "Recorded Buildings: 1980–1999 — Census Sections",
+        "es": "Edificios registrados: 1980–1999 — Secciones censales"
+      },
+      "Edificios registrados: 2000–2009 — Secciones censales": {
+        "en": "Recorded Buildings: 2000–2009 — Census Sections",
+        "es": "Edificios registrados: 2000–2009 — Secciones censales"
+      },
+      "Edificios registrados: 2010–2019 — Secciones censales": {
+        "en": "Recorded Buildings: 2010–2019 — Census Sections",
+        "es": "Edificios registrados: 2010–2019 — Secciones censales"
+      },
+      "Edificios registrados: 2020–2026 — Secciones censales": {
+        "en": "Recorded Buildings: 2020–2026 — Census Sections",
+        "es": "Edificios registrados: 2020–2026 — Secciones censales"
+      },
+      "Edificios registrados — Distritos censales": {
+        "en": "Recorded Buildings — Census Districts",
+        "es": "Edificios registrados — Distritos censales"
+      },
+      "Superficie media de huella de edificio — Distritos censales": {
+        "en": "Mean Building Footprint Area — Census Districts",
+        "es": "Superficie media de huella de edificio — Distritos censales"
+      },
+      "Edificios sin año de construcción conocido — Distritos censales": {
+        "en": "Buildings with Unknown Construction Year — Census Districts",
+        "es": "Edificios sin año de construcción conocido — Distritos censales"
+      },
+      "Edificios registrados: Antes de 1950 — Distritos censales": {
+        "en": "Recorded Buildings: Before 1950 — Census Districts",
+        "es": "Edificios registrados: Antes de 1950 — Distritos censales"
+      },
+      "Edificios registrados: 1950–1979 — Distritos censales": {
+        "en": "Recorded Buildings: 1950–1979 — Census Districts",
+        "es": "Edificios registrados: 1950–1979 — Distritos censales"
+      },
+      "Edificios registrados: 1980–1999 — Distritos censales": {
+        "en": "Recorded Buildings: 1980–1999 — Census Districts",
+        "es": "Edificios registrados: 1980–1999 — Distritos censales"
+      },
+      "Edificios registrados: 2000–2009 — Distritos censales": {
+        "en": "Recorded Buildings: 2000–2009 — Census Districts",
+        "es": "Edificios registrados: 2000–2009 — Distritos censales"
+      },
+      "Edificios registrados: 2010–2019 — Distritos censales": {
+        "en": "Recorded Buildings: 2010–2019 — Census Districts",
+        "es": "Edificios registrados: 2010–2019 — Distritos censales"
+      },
+      "Edificios registrados: 2020–2026 — Distritos censales": {
+        "en": "Recorded Buildings: 2020–2026 — Census Districts",
+        "es": "Edificios registrados: 2020–2026 — Distritos censales"
+      }
+    },
+    "building_footprints": {
+      "Año de construcción más antiguo registrado — Cartagena": {
+        "en": "Earliest Recorded Construction Year — Cartagena",
+        "es": "Año de construcción más antiguo registrado — Cartagena"
+      },
+      "Período de construcción — Cartagena": {
+        "en": "Construction Period — Cartagena",
+        "es": "Período de construcción — Cartagena"
+      },
+      "Año de construcción más antiguo registrado — Fuente Álamo de Murcia": {
+        "en": "Earliest Recorded Construction Year — Fuente Álamo de Murcia",
+        "es": "Año de construcción más antiguo registrado — Fuente Álamo de Murcia"
+      },
+      "Período de construcción — Fuente Álamo de Murcia": {
+        "en": "Construction Period — Fuente Álamo de Murcia",
+        "es": "Período de construcción — Fuente Álamo de Murcia"
+      },
+      "Año de construcción más antiguo registrado — San Javier": {
+        "en": "Earliest Recorded Construction Year — San Javier",
+        "es": "Año de construcción más antiguo registrado — San Javier"
+      },
+      "Período de construcción — San Javier": {
+        "en": "Construction Period — San Javier",
+        "es": "Período de construcción — San Javier"
+      },
+      "Año de construcción más antiguo registrado — San Pedro del Pinatar": {
+        "en": "Earliest Recorded Construction Year — San Pedro del Pinatar",
+        "es": "Año de construcción más antiguo registrado — San Pedro del Pinatar"
+      },
+      "Período de construcción — San Pedro del Pinatar": {
+        "en": "Construction Period — San Pedro del Pinatar",
+        "es": "Período de construcción — San Pedro del Pinatar"
+      },
+      "Año de construcción más antiguo registrado — Torre-Pacheco": {
+        "en": "Earliest Recorded Construction Year — Torre-Pacheco",
+        "es": "Año de construcción más antiguo registrado — Torre-Pacheco"
+      },
+      "Período de construcción — Torre-Pacheco": {
+        "en": "Construction Period — Torre-Pacheco",
+        "es": "Período de construcción — Torre-Pacheco"
+      },
+      "Año de construcción más antiguo registrado — La Unión": {
+        "en": "Earliest Recorded Construction Year — La Unión",
+        "es": "Año de construcción más antiguo registrado — La Unión"
+      },
+      "Período de construcción — La Unión": {
+        "en": "Construction Period — La Unión",
+        "es": "Período de construcción — La Unión"
+      },
+      "Año de construcción más antiguo registrado — Los Alcázares": {
+        "en": "Earliest Recorded Construction Year — Los Alcázares",
+        "es": "Año de construcción más antiguo registrado — Los Alcázares"
+      },
+      "Período de construcción — Los Alcázares": {
+        "en": "Construction Period — Los Alcázares",
+        "es": "Período de construcción — Los Alcázares"
+      }
+    },
+    "mapaelectoral_general": {
+      "Participación electoral": {
+        "en": "Voter Turnout",
+        "es": "Participación electoral"
+      },
+      "Electores censados": {
+        "en": "Registered Electors",
+        "es": "Electores censados"
+      },
+      "Número de votantes": {
+        "en": "Number of Voters",
+        "es": "Número de votantes"
+      },
+      "PP — Porcentaje de voto": {
+        "en": "PP Vote Share",
+        "es": "PP — Porcentaje de voto"
+      },
+      "PSOE — Porcentaje de voto": {
+        "en": "PSOE Vote Share",
+        "es": "PSOE — Porcentaje de voto"
+      },
+      "VOX — Porcentaje de voto": {
+        "en": "VOX Vote Share",
+        "es": "VOX — Porcentaje de voto"
+      },
+      "Familia SUMAR — Porcentaje de voto": {
+        "en": "SUMAR family Vote Share",
+        "es": "Familia SUMAR — Porcentaje de voto"
+      },
+      "CS — Porcentaje de voto": {
+        "en": "CS Vote Share",
+        "es": "CS — Porcentaje de voto"
+      },
+      "UPYD — Porcentaje de voto": {
+        "en": "UPYD Vote Share",
+        "es": "UPYD — Porcentaje de voto"
+      },
+      "CDS — Porcentaje de voto": {
+        "en": "CDS Vote Share",
+        "es": "CDS — Porcentaje de voto"
+      },
+      "Otros (agrupados) — Porcentaje de voto": {
+        "en": "Other (Combined) Vote Share",
+        "es": "Otros (agrupados) — Porcentaje de voto"
+      },
+      "Familia política principal": {
+        "en": "Leading Political Family",
+        "es": "Familia política principal"
+      }
+    },
+    "mapaelectoral_municipal": {
+      "Participación electoral": {
+        "en": "Voter Turnout",
+        "es": "Participación electoral"
+      },
+      "Electores censados": {
+        "en": "Registered Electors",
+        "es": "Electores censados"
+      },
+      "Número de votantes": {
+        "en": "Number of Voters",
+        "es": "Número de votantes"
+      },
+      "PP — Porcentaje de voto": {
+        "en": "PP Vote Share",
+        "es": "PP — Porcentaje de voto"
+      },
+      "PSOE — Porcentaje de voto": {
+        "en": "PSOE Vote Share",
+        "es": "PSOE — Porcentaje de voto"
+      },
+      "VOX — Porcentaje de voto": {
+        "en": "VOX Vote Share",
+        "es": "VOX — Porcentaje de voto"
+      },
+      "Familia SUMAR — Porcentaje de voto": {
+        "en": "SUMAR family Vote Share",
+        "es": "Familia SUMAR — Porcentaje de voto"
+      },
+      "CS — Porcentaje de voto": {
+        "en": "CS Vote Share",
+        "es": "CS — Porcentaje de voto"
+      },
+      "UPYD — Porcentaje de voto": {
+        "en": "UPYD Vote Share",
+        "es": "UPYD — Porcentaje de voto"
+      },
+      "Otros (agrupados) — Porcentaje de voto": {
+        "en": "Other (Combined) Vote Share",
+        "es": "Otros (agrupados) — Porcentaje de voto"
+      },
+      "Familia política principal": {
+        "en": "Leading Political Family",
+        "es": "Familia política principal"
+      }
+    },
+    "mapaelectoral_european": {
+      "Participación electoral": {
+        "en": "Voter Turnout",
+        "es": "Participación electoral"
+      },
+      "Electores censados": {
+        "en": "Registered Electors",
+        "es": "Electores censados"
+      },
+      "Número de votantes": {
+        "en": "Number of Voters",
+        "es": "Número de votantes"
+      },
+      "PP — Porcentaje de voto": {
+        "en": "PP Vote Share",
+        "es": "PP — Porcentaje de voto"
+      },
+      "PSOE — Porcentaje de voto": {
+        "en": "PSOE Vote Share",
+        "es": "PSOE — Porcentaje de voto"
+      },
+      "VOX — Porcentaje de voto": {
+        "en": "VOX Vote Share",
+        "es": "VOX — Porcentaje de voto"
+      },
+      "Familia SUMAR — Porcentaje de voto": {
+        "en": "SUMAR family Vote Share",
+        "es": "Familia SUMAR — Porcentaje de voto"
+      },
+      "CS — Porcentaje de voto": {
+        "en": "CS Vote Share",
+        "es": "CS — Porcentaje de voto"
+      },
+      "UPYD — Porcentaje de voto": {
+        "en": "UPYD Vote Share",
+        "es": "UPYD — Porcentaje de voto"
+      },
+      "ERC — Porcentaje de voto": {
+        "en": "ERC Vote Share",
+        "es": "ERC — Porcentaje de voto"
+      },
+      "Familia JUNTS — Porcentaje de voto": {
+        "en": "JUNTS family Vote Share",
+        "es": "Familia JUNTS — Porcentaje de voto"
+      },
+      "CDS — Porcentaje de voto": {
+        "en": "CDS Vote Share",
+        "es": "CDS — Porcentaje de voto"
+      },
+      "Otros (agrupados) — Porcentaje de voto": {
+        "en": "Other (Combined) Vote Share",
+        "es": "Otros (agrupados) — Porcentaje de voto"
+      },
+      "Familia política principal": {
+        "en": "Leading Political Family",
+        "es": "Familia política principal"
+      }
+    },
+    "land_siose": {
+      "Cobertura del suelo — simple o mixta": {
+        "en": "Land Cover — Single or Mixed",
+        "es": "Cobertura del suelo — simple o mixta"
+      },
+      "Cobertura dominante del suelo": {
+        "en": "Dominant Land Cover",
+        "es": "Cobertura dominante del suelo"
+      },
+      "Cobertura agrícola dominante": {
+        "en": "Dominant Agricultural Cover",
+        "es": "Cobertura agrícola dominante"
+      },
+      "Porcentaje de superficie agrícola": {
+        "en": "Agricultural Land Percentage",
+        "es": "Porcentaje de superficie agrícola"
+      },
+      "Superficie agrícola": {
+        "en": "Agricultural Area",
+        "es": "Superficie agrícola"
+      },
+      "Superficie del polígono": {
+        "en": "Polygon Area",
+        "es": "Superficie del polígono"
+      }
+    },
+    "land_siose_ar": {
+      "Cobertura del suelo — simple o mixta": {
+        "en": "Land Cover — Single or Mixed",
+        "es": "Cobertura del suelo — simple o mixta"
+      },
+      "Cobertura dominante del suelo": {
+        "en": "Dominant Land Cover",
+        "es": "Cobertura dominante del suelo"
+      },
+      "Cobertura agrícola dominante": {
+        "en": "Dominant Agricultural Cover",
+        "es": "Cobertura agrícola dominante"
+      },
+      "Porcentaje de superficie agrícola": {
+        "en": "Agricultural Land Percentage",
+        "es": "Porcentaje de superficie agrícola"
+      },
+      "Superficie agrícola": {
+        "en": "Agricultural Area",
+        "es": "Superficie agrícola"
+      },
+      "Superficie del polígono": {
+        "en": "Polygon Area",
+        "es": "Superficie del polígono"
+      }
+    },
+    "land_sigpac": {
+      "Uso del suelo": {
+        "en": "Land Use",
+        "es": "Uso del suelo"
+      },
+      "Grupo de uso agrícola": {
+        "en": "Agricultural Land-use Group",
+        "es": "Grupo de uso agrícola"
+      },
+      "Coeficiente de regadío": {
+        "en": "Irrigation Coefficient",
+        "es": "Coeficiente de regadío"
+      },
+      "Superficie del polígono": {
+        "en": "Polygon Area",
+        "es": "Superficie del polígono"
+      }
+    },
+    "water_groundwater": {
+      "Acuíferos": {
+        "en": "Aquifer systems",
+        "es": "Acuíferos"
+      },
+      "Masas de agua subterránea": {
+        "en": "Groundwater bodies",
+        "es": "Masas de agua subterránea"
+      }
+    },
+    "water_surface": {
+      "Masas de agua artificiales": {
+        "en": "Artificial surface-water bodies",
+        "es": "Masas de agua artificiales"
+      },
+      "Ríos muy modificados por encauzamiento": {
+        "en": "Channelized river water bodies",
+        "es": "Ríos muy modificados por encauzamiento"
+      },
+      "Aguas costeras muy modificadas": {
+        "en": "Heavily modified coastal waters",
+        "es": "Aguas costeras muy modificadas"
+      },
+      "Aguas de transición muy modificadas": {
+        "en": "Heavily modified transitional waters",
+        "es": "Aguas de transición muy modificadas"
+      },
+      "Aguas costeras naturales": {
+        "en": "Natural coastal waters",
+        "es": "Aguas costeras naturales"
+      },
+      "Ríos naturales": {
+        "en": "Natural river water bodies",
+        "es": "Ríos naturales"
+      },
+      "Embalses": {
+        "en": "Reservoirs",
+        "es": "Embalses"
+      },
+      "Ríos muy modificados por infraestructuras de laminación": {
+        "en": "River bodies modified by flood attenuation infrastructure",
+        "es": "Ríos muy modificados por infraestructuras de laminación"
+      }
+    },
+    "water_infrastructure": {
+      "Acequias, azarbes y otros canales": {
+        "en": "Irrigation and drainage channels",
+        "es": "Acequias, azarbes y otros canales"
+      },
+      "Canal del Taibilla": {
+        "en": "Taibilla Canal",
+        "es": "Canal del Taibilla"
+      },
+      "Canales del trasvase Tajo-Segura": {
+        "en": "Tajo-Segura transfer canals",
+        "es": "Canales del trasvase Tajo-Segura"
+      },
+      "Azudes": {
+        "en": "Weirs and hydraulic barriers",
+        "es": "Azudes"
+      }
+    },
+    "water_network": {
+      "Red hidrográfica completa": {
+        "en": "Complete hydrographic network",
+        "es": "Red hidrográfica completa"
+      },
+      "Red hidrográfica principal": {
+        "en": "Main hydrographic network",
+        "es": "Red hidrográfica principal"
+      }
+    },
+    "water_demand": {
+      "Unidades de demanda agraria": {
+        "en": "Agricultural water demand units",
+        "es": "Unidades de demanda agraria"
+      }
+    },
+    "water_planning": {
+      "Municipios de la CHS": {
+        "en": "CHS municipalities",
+        "es": "Municipios de la CHS"
+      },
+      "Unidades territoriales de sequía": {
+        "en": "Drought monitoring units",
+        "es": "Unidades territoriales de sequía"
+      },
+      "Subzonas del plan hidrológico": {
+        "en": "Hydrological planning subzones",
+        "es": "Subzonas del plan hidrológico"
+      },
+      "Zonas del plan hidrológico": {
+        "en": "Hydrological planning zones",
+        "es": "Zonas del plan hidrológico"
+      },
+      "Demarcación hidrográfica del Segura": {
+        "en": "Segura River Basin district",
+        "es": "Demarcación hidrográfica del Segura"
+      },
+      "Unidades territoriales de escasez": {
+        "en": "Water scarcity monitoring units",
+        "es": "Unidades territoriales de escasez"
+      }
+    },
+    "water_pressure": {
+      "Aguas subterráneas — Contaminación difusa — Suelo agrícola": {
+        "en": "Groundwater — Diffuse pollution — Agricultural land",
+        "es": "Aguas subterráneas — Contaminación difusa — Suelo agrícola"
+      },
+      "Aguas subterráneas — Contaminación difusa — Porcentaje de suelo agrícola": {
+        "en": "Groundwater — Diffuse pollution — Agricultural land percentage",
+        "es": "Aguas subterráneas — Contaminación difusa — Porcentaje de suelo agrícola"
+      },
+      "Aguas subterráneas — Contaminación difusa — Aprovechamientos de aguas subterráneas": {
+        "en": "Groundwater — Diffuse pollution — Groundwater uses",
+        "es": "Aguas subterráneas — Contaminación difusa — Aprovechamientos de aguas subterráneas"
+      },
+      "Aguas subterráneas — Contaminación difusa — Censo ganadero": {
+        "en": "Groundwater — Diffuse pollution — Livestock census",
+        "es": "Aguas subterráneas — Contaminación difusa — Censo ganadero"
+      },
+      "Aguas subterráneas — Contaminación difusa — Porcentaje de escorrentía": {
+        "en": "Groundwater — Diffuse pollution — Runoff percentage",
+        "es": "Aguas subterráneas — Contaminación difusa — Porcentaje de escorrentía"
+      },
+      "Aguas subterráneas — Contaminación difusa — Escorrentía urbana": {
+        "en": "Groundwater — Diffuse pollution — Urban runoff",
+        "es": "Aguas subterráneas — Contaminación difusa — Escorrentía urbana"
+      },
+      "Aguas subterráneas — Contaminación difusa — Excedentes de nitrógeno": {
+        "en": "Groundwater — Diffuse pollution — Nitrogen surpluses",
+        "es": "Aguas subterráneas — Contaminación difusa — Excedentes de nitrógeno"
+      },
+      "Aguas subterráneas — Contaminación difusa — Infraestructuras de transporte": {
+        "en": "Groundwater — Diffuse pollution — Transport infrastructure",
+        "es": "Aguas subterráneas — Contaminación difusa — Infraestructuras de transporte"
+      },
+      "Aguas subterráneas — Contaminación difusa — Porcentaje de infraestructuras de transporte": {
+        "en": "Groundwater — Diffuse pollution — Transport infrastructure percentage",
+        "es": "Aguas subterráneas — Contaminación difusa — Porcentaje de infraestructuras de transporte"
+      },
+      "Aguas subterráneas — Contaminación difusa — Inventario de explotaciones porcinas": {
+        "en": "Groundwater — Diffuse pollution — Pig farm inventory",
+        "es": "Aguas subterráneas — Contaminación difusa — Inventario de explotaciones porcinas"
+      },
+      "Aguas subterráneas — Contaminación difusa — Minería": {
+        "en": "Groundwater — Diffuse pollution — Mining",
+        "es": "Aguas subterráneas — Contaminación difusa — Minería"
+      },
+      "Aguas subterráneas — Contaminación difusa — Porcentaje de superficie minera": {
+        "en": "Groundwater — Diffuse pollution — Mining area percentage",
+        "es": "Aguas subterráneas — Contaminación difusa — Porcentaje de superficie minera"
+      },
+      "Aguas subterráneas — Contaminación difusa — Zonas industriales abandonadas": {
+        "en": "Groundwater — Diffuse pollution — Abandoned industrial areas",
+        "es": "Aguas subterráneas — Contaminación difusa — Zonas industriales abandonadas"
+      },
+      "Aguas subterráneas — Contaminación difusa — Porcentaje de zonas industriales abandonadas": {
+        "en": "Groundwater — Diffuse pollution — Abandoned industrial area percentage",
+        "es": "Aguas subterráneas — Contaminación difusa — Porcentaje de zonas industriales abandonadas"
+      },
+      "Aguas subterráneas — Gasolineras — Estaciones de servicio": {
+        "en": "Groundwater — Fuel stations — Fuel stations",
+        "es": "Aguas subterráneas — Gasolineras — Estaciones de servicio"
+      },
+      "Aguas subterráneas — Gasolineras — Gasolineras en terrenos permeables": {
+        "en": "Groundwater — Fuel stations — Fuel stations on permeable ground",
+        "es": "Aguas subterráneas — Gasolineras — Gasolineras en terrenos permeables"
+      },
+      "Aguas subterráneas — Otras presiones — Zonas de escombreras": {
+        "en": "Groundwater — Other pressures — Waste dump areas",
+        "es": "Aguas subterráneas — Otras presiones — Zonas de escombreras"
+      },
+      "Aguas subterráneas — Contaminación puntual — Aguas de minería — Infiltración (RAV)": {
+        "en": "Groundwater — Point-source pollution — Mine water — Infiltration (RAV)",
+        "es": "Aguas subterráneas — Contaminación puntual — Aguas de minería — Infiltración (RAV)"
+      },
+      "Aguas subterráneas — Contaminación puntual — Aguas residuales urbanas — Cauces secos (RAV)": {
+        "en": "Groundwater — Point-source pollution — Urban wastewater — Dry watercourses (RAV)",
+        "es": "Aguas subterráneas — Contaminación puntual — Aguas residuales urbanas — Cauces secos (RAV)"
+      },
+      "Aguas subterráneas — Contaminación puntual — Aguas residuales urbanas — Infiltración (RAV)": {
+        "en": "Groundwater — Point-source pollution — Urban wastewater — Infiltration (RAV)",
+        "es": "Aguas subterráneas — Contaminación puntual — Aguas residuales urbanas — Infiltración (RAV)"
+      },
+      "Aguas subterráneas — Contaminación puntual — Aguas residuales urbanas — Infiltración (VNA)": {
+        "en": "Groundwater — Point-source pollution — Urban wastewater — Infiltration (VNA)",
+        "es": "Aguas subterráneas — Contaminación puntual — Aguas residuales urbanas — Infiltración (VNA)"
+      },
+      "Aguas subterráneas — Contaminación puntual — Aguas residuales urbanas — Ramblas (RAV)": {
+        "en": "Groundwater — Point-source pollution — Urban wastewater — Ephemeral streams (RAV)",
+        "es": "Aguas subterráneas — Contaminación puntual — Aguas residuales urbanas — Ramblas (RAV)"
+      },
+      "Aguas subterráneas — Contaminación puntual — Instalaciones de la Directiva de Emisiones Industriales (IED) — Infiltración (RAV)": {
+        "en": "Groundwater — Point-source pollution — Industrial Emissions Directive installations (IED) — Infiltration (RAV)",
+        "es": "Aguas subterráneas — Contaminación puntual — Instalaciones de la Directiva de Emisiones Industriales (IED) — Infiltración (RAV)"
+      },
+      "Aguas subterráneas — Contaminación puntual — Instalaciones de la Directiva de Emisiones Industriales (IED) — Ramblas (RAV)": {
+        "en": "Groundwater — Point-source pollution — Industrial Emissions Directive installations (IED) — Ephemeral streams (RAV)",
+        "es": "Aguas subterráneas — Contaminación puntual — Instalaciones de la Directiva de Emisiones Industriales (IED) — Ramblas (RAV)"
+      },
+      "Aguas subterráneas — Contaminación puntual — Instalaciones no IED — Cauces secos (NVA)": {
+        "en": "Groundwater — Point-source pollution — Non-IED installations — Dry watercourses (NVA)",
+        "es": "Aguas subterráneas — Contaminación puntual — Instalaciones no IED — Cauces secos (NVA)"
+      },
+      "Aguas subterráneas — Contaminación puntual — Instalaciones no IED — Cauces secos (RVA)": {
+        "en": "Groundwater — Point-source pollution — Non-IED installations — Dry watercourses (RVA)",
+        "es": "Aguas subterráneas — Contaminación puntual — Instalaciones no IED — Cauces secos (RVA)"
+      },
+      "Aguas subterráneas — Contaminación puntual — Instalaciones no IED — Infiltración (NVA)": {
+        "en": "Groundwater — Point-source pollution — Non-IED installations — Infiltration (NVA)",
+        "es": "Aguas subterráneas — Contaminación puntual — Instalaciones no IED — Infiltración (NVA)"
+      },
+      "Aguas subterráneas — Contaminación puntual — Instalaciones no IED — Infiltración (RVA)": {
+        "en": "Groundwater — Point-source pollution — Non-IED installations — Infiltration (RVA)",
+        "es": "Aguas subterráneas — Contaminación puntual — Instalaciones no IED — Infiltración (RVA)"
+      },
+      "Aguas subterráneas — Contaminación puntual — Instalaciones no IED — Ramblas (RVA)": {
+        "en": "Groundwater — Point-source pollution — Non-IED installations — Ephemeral streams (RVA)",
+        "es": "Aguas subterráneas — Contaminación puntual — Instalaciones no IED — Ramblas (RVA)"
+      },
+      "Aguas subterráneas — Contaminación puntual — Otros vertidos — Cauces secos (RAV)": {
+        "en": "Groundwater — Point-source pollution — Other discharges — Dry watercourses (RAV)",
+        "es": "Aguas subterráneas — Contaminación puntual — Otros vertidos — Cauces secos (RAV)"
+      },
+      "Aguas subterráneas — Contaminación puntual — Vertederos por masa de agua": {
+        "en": "Groundwater — Point-source pollution — Landfills by water body",
+        "es": "Aguas subterráneas — Contaminación puntual — Vertederos por masa de agua"
+      },
+      "Aguas subterráneas — Contaminación puntual — Vertederos asociados a aguas subterráneas": {
+        "en": "Groundwater — Point-source pollution — Landfills associated with groundwater",
+        "es": "Aguas subterráneas — Contaminación puntual — Vertederos asociados a aguas subterráneas"
+      },
+      "Aguas subterráneas — Extracción de agua — Aprovechamientos de aguas subterráneas": {
+        "en": "Groundwater — Water abstraction — Groundwater uses",
+        "es": "Aguas subterráneas — Extracción de agua — Aprovechamientos de aguas subterráneas"
+      },
+      "Aguas superficiales — Extracción de agua — Extracciones de aguas subterráneas": {
+        "en": "Surface water — Water abstraction — Groundwater extraction",
+        "es": "Aguas superficiales — Extracción de agua — Extracciones de aguas subterráneas"
+      },
+      "Aguas superficiales — Presiones ambientales — Aguas costeras naturales — Uso agrícola": {
+        "en": "Surface water — Environmental pressures — Natural coastal waters — Agricultural land use",
+        "es": "Aguas superficiales — Presiones ambientales — Aguas costeras naturales — Uso agrícola"
+      },
+      "Aguas superficiales — Presiones ambientales — Masas lacustres/de transición muy modificadas — Escorrentía urbana": {
+        "en": "Surface water — Environmental pressures — Heavily modified lake/transitional waters — Urban runoff",
+        "es": "Aguas superficiales — Presiones ambientales — Masas lacustres/de transición muy modificadas — Escorrentía urbana"
+      },
+      "Aguas superficiales — Presiones ambientales — Masas lacustres/de transición muy modificadas — Uso agrícola": {
+        "en": "Surface water — Environmental pressures — Heavily modified lake/transitional waters — Agricultural land use",
+        "es": "Aguas superficiales — Presiones ambientales — Masas lacustres/de transición muy modificadas — Uso agrícola"
+      },
+      "Aguas superficiales — Presiones ambientales — Masas lacustres artificiales — Escorrentía urbana": {
+        "en": "Surface water — Environmental pressures — Artificial lake waters — Urban runoff",
+        "es": "Aguas superficiales — Presiones ambientales — Masas lacustres artificiales — Escorrentía urbana"
+      },
+      "Aguas superficiales — Presiones ambientales — Masas lacustres artificiales — Uso agrícola": {
+        "en": "Surface water — Environmental pressures — Artificial lake waters — Agricultural land use",
+        "es": "Aguas superficiales — Presiones ambientales — Masas lacustres artificiales — Uso agrícola"
+      },
+      "Aguas superficiales — Presiones ambientales — Ríos muy modificados por encauzamiento — Escorrentía urbana": {
+        "en": "Surface water — Environmental pressures — Channelized heavily modified rivers — Urban runoff",
+        "es": "Aguas superficiales — Presiones ambientales — Ríos muy modificados por encauzamiento — Escorrentía urbana"
+      },
+      "Aguas superficiales — Presiones ambientales — Ríos muy modificados por encauzamiento — Uso agrícola": {
+        "en": "Surface water — Environmental pressures — Channelized heavily modified rivers — Agricultural land use",
+        "es": "Aguas superficiales — Presiones ambientales — Ríos muy modificados por encauzamiento — Uso agrícola"
+      },
+      "Aguas superficiales — Presiones ambientales — Ríos modificados por infraestructuras de laminación — Escorrentía urbana": {
+        "en": "Surface water — Environmental pressures — Rivers modified by flood attenuation infrastructure — Urban runoff",
+        "es": "Aguas superficiales — Presiones ambientales — Ríos modificados por infraestructuras de laminación — Escorrentía urbana"
+      },
+      "Aguas superficiales — Presiones ambientales — Ríos modificados por infraestructuras de laminación — Uso agrícola": {
+        "en": "Surface water — Environmental pressures — Rivers modified by flood attenuation infrastructure — Agricultural land use",
+        "es": "Aguas superficiales — Presiones ambientales — Ríos modificados por infraestructuras de laminación — Uso agrícola"
+      },
+      "Aguas superficiales — Presiones ambientales — Ríos naturales — Escorrentía urbana": {
+        "en": "Surface water — Environmental pressures — Natural rivers — Urban runoff",
+        "es": "Aguas superficiales — Presiones ambientales — Ríos naturales — Escorrentía urbana"
+      },
+      "Aguas superficiales — Presiones ambientales — Ríos naturales — Uso agrícola": {
+        "en": "Surface water — Environmental pressures — Natural rivers — Agricultural land use",
+        "es": "Aguas superficiales — Presiones ambientales — Ríos naturales — Uso agrícola"
+      },
+      "Aguas superficiales — Presiones ambientales — Uso agrícola del suelo": {
+        "en": "Surface water — Environmental pressures — Agricultural land use",
+        "es": "Aguas superficiales — Presiones ambientales — Uso agrícola del suelo"
+      },
+      "Aguas superficiales — Presiones ambientales — Uso del suelo asociado a escorrentía urbana": {
+        "en": "Surface water — Environmental pressures — Land use associated with urban runoff",
+        "es": "Aguas superficiales — Presiones ambientales — Uso del suelo asociado a escorrentía urbana"
+      },
+      "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Alteración de conexiones entre masas de agua": {
+        "en": "Surface water — Morphological alterations and flow regulation — Altered connections between water bodies",
+        "es": "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Alteración de conexiones entre masas de agua"
+      },
+      "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Azudes": {
+        "en": "Surface water — Morphological alterations and flow regulation — Weirs",
+        "es": "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Azudes"
+      },
+      "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Desvíos hidroeléctricos": {
+        "en": "Surface water — Morphological alterations and flow regulation — Hydroelectric diversions",
+        "es": "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Desvíos hidroeléctricos"
+      },
+      "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Desvíos hidroeléctricos (edición ED50)": {
+        "en": "Surface water — Morphological alterations and flow regulation — Hydroelectric diversions (ED50 edition)",
+        "es": "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Desvíos hidroeléctricos (edición ED50)"
+      },
+      "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Graveras": {
+        "en": "Surface water — Morphological alterations and flow regulation — Gravel extraction sites",
+        "es": "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Graveras"
+      },
+      "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Instalaciones portuarias": {
+        "en": "Surface water — Morphological alterations and flow regulation — Port facilities",
+        "es": "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Instalaciones portuarias"
+      },
+      "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Obstáculos longitudinales": {
+        "en": "Surface water — Morphological alterations and flow regulation — Longitudinal barriers",
+        "es": "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Obstáculos longitudinales"
+      },
+      "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Presas": {
+        "en": "Surface water — Morphological alterations and flow regulation — Dams",
+        "es": "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Presas"
+      },
+      "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Trasvases": {
+        "en": "Surface water — Morphological alterations and flow regulation — Water transfers",
+        "es": "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Trasvases"
+      },
+      "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Trasvases (edición ED50)": {
+        "en": "Surface water — Morphological alterations and flow regulation — Water transfers (ED50 edition)",
+        "es": "Aguas superficiales — Alteraciones morfológicas y regulación del flujo — Trasvases (edición ED50)"
+      },
+      "Aguas superficiales — Otras presiones — Contaminación histórica": {
+        "en": "Surface water — Other pressures — Historical pollution",
+        "es": "Aguas superficiales — Otras presiones — Contaminación histórica"
+      },
+      "Aguas superficiales — Otras presiones — Escombreras": {
+        "en": "Surface water — Other pressures — Waste dumps",
+        "es": "Aguas superficiales — Otras presiones — Escombreras"
+      },
+      "Aguas superficiales — Otras presiones — Escombreras mineras": {
+        "en": "Surface water — Other pressures — Mining waste dumps",
+        "es": "Aguas superficiales — Otras presiones — Escombreras mineras"
+      },
+      "Aguas superficiales — Otras presiones — Presiones relacionadas con especies — Aguas costeras muy modificadas": {
+        "en": "Surface water — Other pressures — Species-related pressures — Heavily modified coastal waters",
+        "es": "Aguas superficiales — Otras presiones — Presiones relacionadas con especies — Aguas costeras muy modificadas"
+      },
+      "Aguas superficiales — Otras presiones — Presiones relacionadas con especies — Aguas costeras naturales": {
+        "en": "Surface water — Other pressures — Species-related pressures — Natural coastal waters",
+        "es": "Aguas superficiales — Otras presiones — Presiones relacionadas con especies — Aguas costeras naturales"
+      },
+      "Aguas superficiales — Otras presiones — Presiones relacionadas con especies — Masas lacustres artificiales": {
+        "en": "Surface water — Other pressures — Species-related pressures — Artificial lake waters",
+        "es": "Aguas superficiales — Otras presiones — Presiones relacionadas con especies — Masas lacustres artificiales"
+      },
+      "Aguas superficiales — Otras presiones — Presiones relacionadas con especies — Masas lacustres/de transición muy modificadas": {
+        "en": "Surface water — Other pressures — Species-related pressures — Heavily modified lake/transitional waters",
+        "es": "Aguas superficiales — Otras presiones — Presiones relacionadas con especies — Masas lacustres/de transición muy modificadas"
+      },
+      "Aguas superficiales — Otras presiones — Presiones relacionadas con especies — Ríos muy modificados por encauzamiento": {
+        "en": "Surface water — Other pressures — Species-related pressures — Channelized heavily modified rivers",
+        "es": "Aguas superficiales — Otras presiones — Presiones relacionadas con especies — Ríos muy modificados por encauzamiento"
+      },
+      "Aguas superficiales — Otras presiones — Presiones relacionadas con especies — Ríos modificados por infraestructuras de laminación": {
+        "en": "Surface water — Other pressures — Species-related pressures — Rivers modified by flood attenuation infrastructure",
+        "es": "Aguas superficiales — Otras presiones — Presiones relacionadas con especies — Ríos modificados por infraestructuras de laminación"
+      },
+      "Aguas superficiales — Otras presiones — Presiones relacionadas con especies — Ríos naturales": {
+        "en": "Surface water — Other pressures — Species-related pressures — Natural rivers",
+        "es": "Aguas superficiales — Otras presiones — Presiones relacionadas con especies — Ríos naturales"
+      },
+      "Aguas superficiales — Contaminación puntual — Otros vertidos puntuales autorizados": {
+        "en": "Surface water — Point-source pollution — Other authorized point discharges",
+        "es": "Aguas superficiales — Contaminación puntual — Otros vertidos puntuales autorizados"
+      },
+      "Aguas superficiales — Contaminación puntual — Otros vertidos puntuales no autorizados": {
+        "en": "Surface water — Point-source pollution — Other unauthorized point discharges",
+        "es": "Aguas superficiales — Contaminación puntual — Otros vertidos puntuales no autorizados"
+      },
+      "Aguas superficiales — Contaminación puntual — Principales desaladoras": {
+        "en": "Surface water — Point-source pollution — Main desalination plants",
+        "es": "Aguas superficiales — Contaminación puntual — Principales desaladoras"
+      },
+      "Aguas superficiales — Contaminación puntual — Vertederos controlados — Aguas costeras muy modificadas": {
+        "en": "Surface water — Point-source pollution — Controlled landfills — Heavily modified coastal waters",
+        "es": "Aguas superficiales — Contaminación puntual — Vertederos controlados — Aguas costeras muy modificadas"
+      },
+      "Aguas superficiales — Contaminación puntual — Vertederos controlados — Aguas costeras naturales": {
+        "en": "Surface water — Point-source pollution — Controlled landfills — Natural coastal waters",
+        "es": "Aguas superficiales — Contaminación puntual — Vertederos controlados — Aguas costeras naturales"
+      },
+      "Aguas superficiales — Contaminación puntual — Vertederos controlados — Ríos modificados (UMWB) y naturales": {
+        "en": "Surface water — Point-source pollution — Controlled landfills — Modified (UMWB) and natural rivers",
+        "es": "Aguas superficiales — Contaminación puntual — Vertederos controlados — Ríos modificados (UMWB) y naturales"
+      },
+      "Aguas superficiales — Contaminación puntual — Vertidos urbanos autorizados": {
+        "en": "Surface water — Point-source pollution — Authorized urban discharges",
+        "es": "Aguas superficiales — Contaminación puntual — Vertidos urbanos autorizados"
+      }
+    },
+    "water_protected": {
+      "Zonas de baño costeras": {
+        "en": "Coastal bathing waters",
+        "es": "Zonas de baño costeras"
+      },
+      "Estaciones afectadas por nitratos": {
+        "en": "Nitrate-affected monitoring stations",
+        "es": "Estaciones afectadas por nitratos"
+      },
+      "Zonas de interés pesquero": {
+        "en": "Areas of fisheries interest",
+        "es": "Zonas de interés pesquero"
+      },
+      "Inventario Español de Zonas Húmedas": {
+        "en": "Spanish Wetland Inventory",
+        "es": "Inventario Español de Zonas Húmedas"
+      },
+      "Zonas declaradas de aguas minerales y termales": {
+        "en": "Designated mineral and thermal water areas",
+        "es": "Zonas declaradas de aguas minerales y termales"
+      },
+      "Zonas de aguas minerales y termales en trámite": {
+        "en": "Mineral and thermal water areas pending designation",
+        "es": "Zonas de aguas minerales y termales en trámite"
+      },
+      "Zonas de producción de moluscos": {
+        "en": "Mollusc production areas",
+        "es": "Zonas de producción de moluscos"
+      },
+      "Zonas especialmente protegidas": {
+        "en": "Specially protected areas",
+        "es": "Zonas especialmente protegidas"
+      },
+      "LIC y ZEC relacionados con el agua": {
+        "en": "Water-related SCI and SAC sites",
+        "es": "LIC y ZEC relacionados con el agua"
+      },
+      "Lugares de importancia comunitaria (LIC)": {
+        "en": "Sites of Community Importance (SCI)",
+        "es": "Lugares de importancia comunitaria (LIC)"
+      },
+      "Zonas de especial protección para las aves (ZEPA)": {
+        "en": "Special Protection Areas for birds (SPA)",
+        "es": "Zonas de especial protección para las aves (ZEPA)"
+      },
+      "Áreas de captación de zonas sensibles": {
+        "en": "Catchment areas of sensitive zones",
+        "es": "Áreas de captación de zonas sensibles"
+      },
+      "Zonas sensibles — aglomeraciones (10.000 habitantes equivalentes)": {
+        "en": "Sensitive areas — agglomerations (10,000 population equivalent)",
+        "es": "Zonas sensibles — aglomeraciones (10.000 habitantes equivalentes)"
+      },
+      "Zonas sensibles — cuencas vertientes": {
+        "en": "Sensitive areas — contributing catchments",
+        "es": "Zonas sensibles — cuencas vertientes"
+      },
+      "Zonas sensibles lineales": {
+        "en": "Sensitive areas — linear features",
+        "es": "Zonas sensibles lineales"
+      },
+      "Zonas sensibles poligonales": {
+        "en": "Sensitive areas — polygon features",
+        "es": "Zonas sensibles poligonales"
+      },
+      "ZEPA relacionadas con el agua": {
+        "en": "Water-related Special Protection Areas for birds (SPA)",
+        "es": "ZEPA relacionadas con el agua"
+      },
+      "Zonas vulnerables a nitratos": {
+        "en": "Nitrate-vulnerable zones",
+        "es": "Zonas vulnerables a nitratos"
+      },
+      "Captaciones de abastecimiento en aguas costeras": {
+        "en": "Drinking water abstractions from coastal waters",
+        "es": "Captaciones de abastecimiento en aguas costeras"
+      },
+      "Captaciones de abastecimiento en aguas superficiales": {
+        "en": "Drinking water abstractions from surface waters",
+        "es": "Captaciones de abastecimiento en aguas superficiales"
+      },
+      "Zonas costeras de protección del abastecimiento": {
+        "en": "Coastal drinking water protection zones",
+        "es": "Zonas costeras de protección del abastecimiento"
+      },
+      "Zonas de protección del abastecimiento en embalses": {
+        "en": "Reservoir drinking water protection zones",
+        "es": "Zonas de protección del abastecimiento en embalses"
+      },
+      "Humedales Ramsar": {
+        "en": "Ramsar wetlands",
+        "es": "Humedales Ramsar"
+      }
+    }
+  }
+}

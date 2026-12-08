@@ -1,0 +1,172 @@
+[
+  {
+    "code": "AG",
+    "name_es": "CORRIENTES Y SUPERFICIES DE AGUA",
+    "name_en": "Watercourses and water bodies"
+  },
+  {
+    "code": "CA",
+    "name_es": "VIALES",
+    "name_en": "Roads"
+  },
+  {
+    "code": "CF",
+    "name_es": "Asociación Cítricos-Frutales",
+    "name_en": "Citrus and other fruit trees"
+  },
+  {
+    "code": "CI",
+    "name_es": "CITRICOS",
+    "name_en": "Citrus fruit trees"
+  },
+  {
+    "code": "CO",
+    "name_es": "CONTORNO OLIVAR",
+    "name_en": "Olive grove perimeter"
+  },
+  {
+    "code": "CS",
+    "name_es": "Asociación Cítricos-Frutales de cáscara",
+    "name_en": "Citrus and nut crops"
+  },
+  {
+    "code": "CV",
+    "name_es": "Asociación Cítricos-Viñedo",
+    "name_en": "Citrus trees and vineyards"
+  },
+  {
+    "code": "ED",
+    "name_es": "EDIFICACIONES",
+    "name_en": "Buildings"
+  },
+  {
+    "code": "EP",
+    "name_es": "ELEMENTO DEL PAISAJE",
+    "name_en": "Landscape feature"
+  },
+  {
+    "code": "FF",
+    "name_es": "Asociación Frutales-Frutales de cáscara",
+    "name_en": "Fruit trees and nut crops"
+  },
+  {
+    "code": "FL",
+    "name_es": "FRUTOS SECOS Y OLIVAR",
+    "name_en": "Nut crops and olive groves"
+  },
+  {
+    "code": "FO",
+    "name_es": "FORESTAL",
+    "name_en": "Forest"
+  },
+  {
+    "code": "FS",
+    "name_es": "FRUTOS SECOS",
+    "name_en": "Nut crops"
+  },
+  {
+    "code": "FV",
+    "name_es": "FRUTOS SECOS Y VIÑEDO",
+    "name_en": "Nut crops and vineyards"
+  },
+  {
+    "code": "FY",
+    "name_es": "FRUTALES",
+    "name_en": "Fruit trees"
+  },
+  {
+    "code": "IM",
+    "name_es": "IMPRODUCTIVOS",
+    "name_en": "Unproductive land"
+  },
+  {
+    "code": "IS",
+    "name_es": "ISLAS",
+    "name_en": "Islands"
+  },
+  {
+    "code": "IV",
+    "name_es": "INVERNADEROS Y CULTIVOS BAJO PLASTICO",
+    "name_en": "Greenhouses and crops under plastic"
+  },
+  {
+    "code": "MT",
+    "name_es": "MATORRAL",
+    "name_en": "Shrubland"
+  },
+  {
+    "code": "OC",
+    "name_es": "Asociación Olivar-Cítricos",
+    "name_en": "Olive groves and citrus trees"
+  },
+  {
+    "code": "OF",
+    "name_es": "OLIVAR -  FRUTAL",
+    "name_en": "Olive groves and fruit trees"
+  },
+  {
+    "code": "OP",
+    "name_es": "Otros cultivos Permanentes",
+    "name_en": "Other permanent crops"
+  },
+  {
+    "code": "OV",
+    "name_es": "OLIVAR",
+    "name_en": "Olive groves"
+  },
+  {
+    "code": "PA",
+    "name_es": "PASTO CON ARBOLADO",
+    "name_en": "Wooded pasture"
+  },
+  {
+    "code": "PR",
+    "name_es": "PASTO ARBUSTIVO",
+    "name_en": "Shrubby pasture"
+  },
+  {
+    "code": "PS",
+    "name_es": "PASTIZAL",
+    "name_en": "Natural pasture"
+  },
+  {
+    "code": "TA",
+    "name_es": "TIERRAS ARABLES",
+    "name_en": "Arable land"
+  },
+  {
+    "code": "TH",
+    "name_es": "HUERTA",
+    "name_en": "Market gardens"
+  },
+  {
+    "code": "VF",
+    "name_es": "VIÑEDO - FRUTAL",
+    "name_en": "Vineyards and fruit trees"
+  },
+  {
+    "code": "VI",
+    "name_es": "VIÑEDO",
+    "name_en": "Vineyards"
+  },
+  {
+    "code": "VO",
+    "name_es": "VIÑEDO - OLIVAR",
+    "name_en": "Vineyards and olive groves"
+  },
+  {
+    "code": "ZC",
+    "name_es": "ZONA CONCENTRADA NO INCLUIDA EN LA ORTOF",
+    "name_en": "Consolidated area not included in orthophotography"
+  },
+  {
+    "code": "ZU",
+    "name_es": "ZONA URBANA",
+    "name_en": "Urban areas"
+  },
+  {
+    "code": "ZV",
+    "name_es": "ZONA CENSURADA",
+    "name_en": "Censored area"
+  }
+]

@@ -1,0 +1,4706 @@
+[
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 599,
+    "abbreviation": null,
+    "name_es": "Compuestas",
+    "name_en": "Composite land cover"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 99,
+    "abbreviation": null,
+    "name_es": "Simples",
+    "name_en": "Simple land cover"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 100,
+    "abbreviation": null,
+    "name_es": "Coberturas Artificiales",
+    "name_en": "Artificial land cover"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 101,
+    "abbreviation": "EDF",
+    "name_es": "Edificación",
+    "name_en": "Buildings"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 102,
+    "abbreviation": "ZAU",
+    "name_es": "Zona Verde Artificial y Arbolado Urbano",
+    "name_en": "Artificial green spaces and urban trees"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 103,
+    "abbreviation": "LAA",
+    "name_es": "Lámina de Agua Artificial",
+    "name_en": "Artificial water bodies"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 104,
+    "abbreviation": "VAP",
+    "name_es": "Vial, Aparcamiento o Zona Peatonal sin Vegetación",
+    "name_en": "Roads, parking and unvegetated pedestrian areas"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 111,
+    "abbreviation": "OCT",
+    "name_es": "Otras Construcciones",
+    "name_en": "Other structures"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 121,
+    "abbreviation": "SNE",
+    "name_es": "Suelo No Edificado",
+    "name_en": "Undeveloped land"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 131,
+    "abbreviation": "ZEV",
+    "name_es": "Zonas de Extracción o Vertido",
+    "name_en": "Extraction or dumping areas"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 200,
+    "abbreviation": null,
+    "name_es": "Cultivos",
+    "name_en": "Crops"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 210,
+    "abbreviation": null,
+    "name_es": "Cultivos Herbáceos",
+    "name_en": "Herbaceous crops"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 211,
+    "abbreviation": "CHA",
+    "name_es": "Arroz",
+    "name_en": "Rice"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 212,
+    "abbreviation": "CHL",
+    "name_es": "Cultivos Herbáceos distintos de Arroz",
+    "name_en": "Herbaceous crops other than rice"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 220,
+    "abbreviation": null,
+    "name_es": "Leñosos",
+    "name_en": "Woody crops"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 221,
+    "abbreviation": null,
+    "name_es": "Frutales",
+    "name_en": "Fruit trees"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 222,
+    "abbreviation": "LFC",
+    "name_es": "Frutales Cítricos",
+    "name_en": "Citrus fruit trees"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 223,
+    "abbreviation": "LFN",
+    "name_es": "Frutales No Cítricos",
+    "name_en": "Non-citrus fruit trees"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 231,
+    "abbreviation": "LVI",
+    "name_es": "Viñedo",
+    "name_en": "Vineyards"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 232,
+    "abbreviation": "LOL",
+    "name_es": "Olivar",
+    "name_en": "Olive groves"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 241,
+    "abbreviation": "LOC",
+    "name_es": "Otros Leñosos",
+    "name_en": "Other woody crops"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 290,
+    "abbreviation": "PRD",
+    "name_es": "Prados",
+    "name_en": "Meadows"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 300,
+    "abbreviation": "PST",
+    "name_es": "Pastizal",
+    "name_en": "Natural pasture"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 310,
+    "abbreviation": null,
+    "name_es": "Arbolado Forestal",
+    "name_en": "Forest tree cover"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 311,
+    "abbreviation": null,
+    "name_es": "Frondosas",
+    "name_en": "Broadleaf trees"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 312,
+    "abbreviation": "FDC",
+    "name_es": "Frondosas Caducifolias",
+    "name_en": "Deciduous broadleaf trees"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 313,
+    "abbreviation": "FDP",
+    "name_es": "Frondosas Perennifolias",
+    "name_en": "Evergreen broadleaf trees"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 316,
+    "abbreviation": "CNF",
+    "name_es": "Coniferas",
+    "name_en": "Conifers"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 320,
+    "abbreviation": "MTR",
+    "name_es": "Matorral",
+    "name_en": "Shrubland"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 330,
+    "abbreviation": null,
+    "name_es": "Terrenos sin Vegetación",
+    "name_en": "Land without vegetation"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 331,
+    "abbreviation": "PDA",
+    "name_es": "Playas, dunas y arenales",
+    "name_en": "Beaches, dunes and sandy areas"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 333,
+    "abbreviation": "SDN",
+    "name_es": "Suelo Desnudo",
+    "name_en": "Bare soil"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 334,
+    "abbreviation": "ZQM",
+    "name_es": "Zonas Quemadas",
+    "name_en": "Burned areas"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 335,
+    "abbreviation": "GNP",
+    "name_es": "Glaciares y Nieves permanentes",
+    "name_en": "Glaciers and permanent snow"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 336,
+    "abbreviation": "RMB",
+    "name_es": "Ramblas",
+    "name_en": "Ephemeral stream channels"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 350,
+    "abbreviation": null,
+    "name_es": "Roquedos",
+    "name_en": "Rocky areas"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 351,
+    "abbreviation": "ACM",
+    "name_es": "Acantilados Marinos",
+    "name_en": "Sea cliffs"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 352,
+    "abbreviation": "ARR",
+    "name_es": "Afloramientos Rocosos y Roquedos",
+    "name_en": "Rock outcrops and rocky areas"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 353,
+    "abbreviation": "CCH",
+    "name_es": "Canchales",
+    "name_en": "Scree slopes"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 354,
+    "abbreviation": "CLC",
+    "name_es": "Coladas Lávicas",
+    "name_en": "Lava flows"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 400,
+    "abbreviation": null,
+    "name_es": "Coberturas Húmedas",
+    "name_en": "Wetland cover"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 410,
+    "abbreviation": null,
+    "name_es": "Humedales Continentales",
+    "name_en": "Inland wetlands"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 411,
+    "abbreviation": "HPA",
+    "name_es": "Zonas Pantanosas",
+    "name_en": "Marshy areas"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 412,
+    "abbreviation": "HTU",
+    "name_es": "Turberas",
+    "name_en": "Peatlands"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 413,
+    "abbreviation": "HSA",
+    "name_es": "Salinas Continentales",
+    "name_en": "Inland salt pans"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 420,
+    "abbreviation": null,
+    "name_es": "Humedales Marinos",
+    "name_en": "Coastal wetlands"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 421,
+    "abbreviation": "HMA",
+    "name_es": "Marismas",
+    "name_en": "Salt marshes"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 422,
+    "abbreviation": "HSM",
+    "name_es": "Salinas Marinas",
+    "name_en": "Coastal salt pans"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 500,
+    "abbreviation": null,
+    "name_es": "Coberturas de Agua",
+    "name_en": "Water cover"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 510,
+    "abbreviation": null,
+    "name_es": "Aguas Continentales",
+    "name_en": "Inland waters"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 511,
+    "abbreviation": "ACU",
+    "name_es": "Cursos de Agua",
+    "name_en": "Watercourses"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 512,
+    "abbreviation": null,
+    "name_es": "Láminas de Agua",
+    "name_en": "Water bodies"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 513,
+    "abbreviation": "ALG",
+    "name_es": "Lagos y Lagunas",
+    "name_en": "Lakes and lagoons"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 514,
+    "abbreviation": "AEM",
+    "name_es": "Embalses",
+    "name_en": "Reservoirs"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 520,
+    "abbreviation": null,
+    "name_es": "Aguas Marinas",
+    "name_en": "Marine waters"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 521,
+    "abbreviation": "ALC",
+    "name_es": "Lagunas Costeras",
+    "name_en": "Coastal lagoons"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 522,
+    "abbreviation": "AES",
+    "name_es": "Estuarios",
+    "name_en": "Estuaries"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 523,
+    "abbreviation": "AMO",
+    "name_es": "Mares y Océanos",
+    "name_en": "Seas and oceans"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 600,
+    "abbreviation": null,
+    "name_es": "No Predefinida",
+    "name_en": "Non-predefined composite cover"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 700,
+    "abbreviation": null,
+    "name_es": "Predefinida",
+    "name_en": "Predefined composite cover"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 701,
+    "abbreviation": "DHS",
+    "name_es": "Dehesa",
+    "name_en": "Dehesa agroforestry"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 702,
+    "abbreviation": "OVD",
+    "name_es": "Olivar-Viñedo",
+    "name_en": "Olive groves and vineyards"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 703,
+    "abbreviation": "AAR",
+    "name_es": "Asentamiento Agrícola Residencial",
+    "name_en": "Agricultural residential settlement"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 704,
+    "abbreviation": "UER",
+    "name_es": "Huerta Familiar",
+    "name_en": "Household vegetable gardens"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 800,
+    "abbreviation": null,
+    "name_es": "Artificial",
+    "name_en": "Artificial land"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 810,
+    "abbreviation": null,
+    "name_es": "Urbano Mixto",
+    "name_en": "Mixed urban land"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 811,
+    "abbreviation": "UCS",
+    "name_es": "Casco",
+    "name_en": "Historic urban core"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 812,
+    "abbreviation": "UEN",
+    "name_es": "Ensanche",
+    "name_en": "Urban expansion area"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 813,
+    "abbreviation": "UDS",
+    "name_es": "Discontinuo",
+    "name_en": "Discontinuous urban fabric"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 820,
+    "abbreviation": null,
+    "name_es": "Industrial",
+    "name_en": "Industrial land"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 821,
+    "abbreviation": "IPO",
+    "name_es": "Polígono Industrial Ordenado",
+    "name_en": "Planned industrial estate"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 822,
+    "abbreviation": "IPS",
+    "name_es": "Polígono Industrial sin Ordenar",
+    "name_en": "Unplanned industrial estate"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 823,
+    "abbreviation": "IAS",
+    "name_es": "Industrial Aislada",
+    "name_en": "Isolated industrial development"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 830,
+    "abbreviation": null,
+    "name_es": "Primario",
+    "name_en": "Primary-sector land"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 831,
+    "abbreviation": "PAG",
+    "name_es": "Agrícola, Ganadero",
+    "name_en": "Agriculture and livestock"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 832,
+    "abbreviation": "PFT",
+    "name_es": "Forestal Primario",
+    "name_en": "Forestry"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 833,
+    "abbreviation": "PMX",
+    "name_es": "Minero Extractivo",
+    "name_en": "Mining and extraction"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 834,
+    "abbreviation": "PPS",
+    "name_es": "Piscifactoria",
+    "name_en": "Fish farms"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 840,
+    "abbreviation": null,
+    "name_es": "Terciario",
+    "name_en": "Service-sector land"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 841,
+    "abbreviation": "TCO",
+    "name_es": "Comercial y Oficinas",
+    "name_en": "Commercial and office facilities"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 842,
+    "abbreviation": "TCH",
+    "name_es": "Complejo Hotelero",
+    "name_en": "Hotel complexes"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 843,
+    "abbreviation": "TPR",
+    "name_es": "Parque Recreativo",
+    "name_en": "Recreational parks"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 844,
+    "abbreviation": "TCG",
+    "name_es": "Camping",
+    "name_en": "Campgrounds"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 850,
+    "abbreviation": null,
+    "name_es": "Equipamiento Dotacional",
+    "name_en": "Public and community facilities"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 851,
+    "abbreviation": "EAI",
+    "name_es": "Administrativo Institucional",
+    "name_en": "Administrative and institutional facilities"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 852,
+    "abbreviation": "ESN",
+    "name_es": "Sanitario",
+    "name_en": "Healthcare facilities"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 853,
+    "abbreviation": "ECM",
+    "name_es": "Cementerio",
+    "name_en": "Cemeteries"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 854,
+    "abbreviation": "EDU",
+    "name_es": "Educación",
+    "name_en": "Educational facilities"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 855,
+    "abbreviation": "EPN",
+    "name_es": "Penitenciario",
+    "name_en": "Correctional facilities"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 856,
+    "abbreviation": "ERG",
+    "name_es": "Religioso",
+    "name_en": "Religious facilities"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 857,
+    "abbreviation": "ECL",
+    "name_es": "Cultural",
+    "name_en": "Cultural facilities"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 858,
+    "abbreviation": "EDP",
+    "name_es": "Deportivo",
+    "name_en": "Sports facilities"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 859,
+    "abbreviation": "ECG",
+    "name_es": "Campo de Golf",
+    "name_en": "Golf courses"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 860,
+    "abbreviation": "EPU",
+    "name_es": "Parque Urbano",
+    "name_en": "Urban parks"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 870,
+    "abbreviation": null,
+    "name_es": "Infraestructuras",
+    "name_en": "Infrastructure"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 880,
+    "abbreviation": null,
+    "name_es": "Transporte",
+    "name_en": "Transport infrastructure"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 881,
+    "abbreviation": "NRV",
+    "name_es": "Red Viaria",
+    "name_en": "Road network"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 882,
+    "abbreviation": "NRF",
+    "name_es": "Red Ferroviaria",
+    "name_en": "Railway network"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 883,
+    "abbreviation": "NPO",
+    "name_es": "Portuario",
+    "name_en": "Port infrastructure"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 884,
+    "abbreviation": "NAP",
+    "name_es": "Aeroportuario",
+    "name_en": "Airport infrastructure"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 890,
+    "abbreviation": null,
+    "name_es": "Energía",
+    "name_en": "Energy infrastructure"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 891,
+    "abbreviation": "NEO",
+    "name_es": "Eólica",
+    "name_en": "Wind energy"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 892,
+    "abbreviation": "NSL",
+    "name_es": "Solar",
+    "name_en": "Solar energy"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 893,
+    "abbreviation": "NCL",
+    "name_es": "Nuclear",
+    "name_en": "Nuclear energy"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 894,
+    "abbreviation": "NEL",
+    "name_es": "Eléctrica",
+    "name_en": "Electrical infrastructure"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 895,
+    "abbreviation": "NTM",
+    "name_es": "Térmica",
+    "name_en": "Thermal energy"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 896,
+    "abbreviation": "NHD",
+    "name_es": "Hidroeléctrica",
+    "name_en": "Hydroelectric energy"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 897,
+    "abbreviation": "NGO",
+    "name_es": "Gaseoducto Oleoducto",
+    "name_en": "Gas and oil pipelines"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 900,
+    "abbreviation": "NTC",
+    "name_es": "Telecomunicaciones",
+    "name_en": "Telecommunications"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 910,
+    "abbreviation": null,
+    "name_es": "Suministro de Agua",
+    "name_en": "Water supply"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 911,
+    "abbreviation": "NDP",
+    "name_es": "Depuradoras y Potabilizadoras",
+    "name_en": "Wastewater and drinking water treatment plants"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 912,
+    "abbreviation": "NCC",
+    "name_es": "Conducciones y Canales",
+    "name_en": "Pipelines and canals"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 913,
+    "abbreviation": "NDS",
+    "name_es": "Desalinizadora",
+    "name_en": "Desalination plants"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 920,
+    "abbreviation": null,
+    "name_es": "Residuos",
+    "name_en": "Waste management"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 921,
+    "abbreviation": "NVE",
+    "name_es": "Vertederos y Escombreras",
+    "name_en": "Landfills and waste disposal sites"
+  },
+  {
+    "year": 2005,
+    "product": "SIOSE",
+    "code": 922,
+    "abbreviation": "NPT",
+    "name_es": "Plantas de Tratamiento",
+    "name_en": "Waste treatment plants"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 599,
+    "abbreviation": null,
+    "name_es": "Compuestas",
+    "name_en": "Composite land cover"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 99,
+    "abbreviation": null,
+    "name_es": "Simples",
+    "name_en": "Simple land cover"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 100,
+    "abbreviation": null,
+    "name_es": "Coberturas Artificiales",
+    "name_en": "Artificial land cover"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 101,
+    "abbreviation": "EDF",
+    "name_es": "Edificación",
+    "name_en": "Buildings"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 102,
+    "abbreviation": "ZAU",
+    "name_es": "Zona Verde Artificial y Arbolado Urbano",
+    "name_en": "Artificial green spaces and urban trees"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 103,
+    "abbreviation": "LAA",
+    "name_es": "Lámina de Agua Artificial",
+    "name_en": "Artificial water bodies"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 104,
+    "abbreviation": "VAP",
+    "name_es": "Vial, Aparcamiento o Zona Peatonal sin Vegetación",
+    "name_en": "Roads, parking and unvegetated pedestrian areas"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 111,
+    "abbreviation": "OCT",
+    "name_es": "Otras Construcciones",
+    "name_en": "Other structures"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 121,
+    "abbreviation": "SNE",
+    "name_es": "Suelo No Edificado",
+    "name_en": "Undeveloped land"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 131,
+    "abbreviation": "ZEV",
+    "name_es": "Zonas de Extracción o Vertido",
+    "name_en": "Extraction or dumping areas"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 200,
+    "abbreviation": null,
+    "name_es": "Cultivos",
+    "name_en": "Crops"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 210,
+    "abbreviation": null,
+    "name_es": "Cultivos Herbáceos",
+    "name_en": "Herbaceous crops"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 211,
+    "abbreviation": "CHA",
+    "name_es": "Arroz",
+    "name_en": "Rice"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 212,
+    "abbreviation": "CHL",
+    "name_es": "Cultivos Herbáceos distintos de Arroz",
+    "name_en": "Herbaceous crops other than rice"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 220,
+    "abbreviation": null,
+    "name_es": "Leñosos",
+    "name_en": "Woody crops"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 221,
+    "abbreviation": null,
+    "name_es": "Frutales",
+    "name_en": "Fruit trees"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 222,
+    "abbreviation": "LFC",
+    "name_es": "Frutales Cítricos",
+    "name_en": "Citrus fruit trees"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 223,
+    "abbreviation": "LFN",
+    "name_es": "Frutales No Cítricos",
+    "name_en": "Non-citrus fruit trees"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 231,
+    "abbreviation": "LVI",
+    "name_es": "Viñedo",
+    "name_en": "Vineyards"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 232,
+    "abbreviation": "LOL",
+    "name_es": "Olivar",
+    "name_en": "Olive groves"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 241,
+    "abbreviation": "LOC",
+    "name_es": "Otros Leñosos",
+    "name_en": "Other woody crops"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 290,
+    "abbreviation": "PRD",
+    "name_es": "Prados",
+    "name_en": "Meadows"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 300,
+    "abbreviation": "PST",
+    "name_es": "Pastizal",
+    "name_en": "Natural pasture"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 310,
+    "abbreviation": null,
+    "name_es": "Arbolado Forestal",
+    "name_en": "Forest tree cover"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 311,
+    "abbreviation": null,
+    "name_es": "Frondosas",
+    "name_en": "Broadleaf trees"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 312,
+    "abbreviation": "FDC",
+    "name_es": "Frondosas Caducifolias",
+    "name_en": "Deciduous broadleaf trees"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 313,
+    "abbreviation": "FDP",
+    "name_es": "Frondosas Perennifolias",
+    "name_en": "Evergreen broadleaf trees"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 316,
+    "abbreviation": "CNF",
+    "name_es": "Coniferas",
+    "name_en": "Conifers"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 320,
+    "abbreviation": "MTR",
+    "name_es": "Matorral",
+    "name_en": "Shrubland"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 330,
+    "abbreviation": null,
+    "name_es": "Terrenos sin Vegetación",
+    "name_en": "Land without vegetation"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 331,
+    "abbreviation": "PDA",
+    "name_es": "Playas, dunas y arenales",
+    "name_en": "Beaches, dunes and sandy areas"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 333,
+    "abbreviation": "SDN",
+    "name_es": "Suelo Desnudo",
+    "name_en": "Bare soil"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 334,
+    "abbreviation": "ZQM",
+    "name_es": "Zonas Quemadas",
+    "name_en": "Burned areas"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 335,
+    "abbreviation": "GNP",
+    "name_es": "Glaciares y Nieves permanentes",
+    "name_en": "Glaciers and permanent snow"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 336,
+    "abbreviation": "RMB",
+    "name_es": "Ramblas",
+    "name_en": "Ephemeral stream channels"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 350,
+    "abbreviation": null,
+    "name_es": "Roquedos",
+    "name_en": "Rocky areas"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 351,
+    "abbreviation": "ACM",
+    "name_es": "Acantilados Marinos",
+    "name_en": "Sea cliffs"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 352,
+    "abbreviation": "ARR",
+    "name_es": "Afloramientos Rocosos y Roquedos",
+    "name_en": "Rock outcrops and rocky areas"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 353,
+    "abbreviation": "CCH",
+    "name_es": "Canchales",
+    "name_en": "Scree slopes"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 354,
+    "abbreviation": "CLC",
+    "name_es": "Coladas Lávicas",
+    "name_en": "Lava flows"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 400,
+    "abbreviation": null,
+    "name_es": "Coberturas Húmedas",
+    "name_en": "Wetland cover"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 410,
+    "abbreviation": null,
+    "name_es": "Humedales Continentales",
+    "name_en": "Inland wetlands"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 411,
+    "abbreviation": "HPA",
+    "name_es": "Zonas Pantanosas",
+    "name_en": "Marshy areas"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 412,
+    "abbreviation": "HTU",
+    "name_es": "Turberas",
+    "name_en": "Peatlands"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 413,
+    "abbreviation": "HSA",
+    "name_es": "Salinas Continentales",
+    "name_en": "Inland salt pans"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 420,
+    "abbreviation": null,
+    "name_es": "Humedales Marinos",
+    "name_en": "Coastal wetlands"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 421,
+    "abbreviation": "HMA",
+    "name_es": "Marismas",
+    "name_en": "Salt marshes"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 422,
+    "abbreviation": "HSM",
+    "name_es": "Salinas Marinas",
+    "name_en": "Coastal salt pans"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 500,
+    "abbreviation": null,
+    "name_es": "Coberturas de Agua",
+    "name_en": "Water cover"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 510,
+    "abbreviation": null,
+    "name_es": "Aguas Continentales",
+    "name_en": "Inland waters"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 511,
+    "abbreviation": "ACU",
+    "name_es": "Cursos de Agua",
+    "name_en": "Watercourses"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 512,
+    "abbreviation": null,
+    "name_es": "Láminas de Agua",
+    "name_en": "Water bodies"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 513,
+    "abbreviation": "ALG",
+    "name_es": "Lagos y Lagunas",
+    "name_en": "Lakes and lagoons"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 514,
+    "abbreviation": "AEM",
+    "name_es": "Embalses",
+    "name_en": "Reservoirs"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 520,
+    "abbreviation": null,
+    "name_es": "Aguas Marinas",
+    "name_en": "Marine waters"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 521,
+    "abbreviation": "ALC",
+    "name_es": "Lagunas Costeras",
+    "name_en": "Coastal lagoons"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 522,
+    "abbreviation": "AES",
+    "name_es": "Estuarios",
+    "name_en": "Estuaries"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 523,
+    "abbreviation": "AMO",
+    "name_es": "Mares y Océanos",
+    "name_en": "Seas and oceans"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 600,
+    "abbreviation": null,
+    "name_es": "No Predefinida",
+    "name_en": "Non-predefined composite cover"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 700,
+    "abbreviation": null,
+    "name_es": "Predefinida",
+    "name_en": "Predefined composite cover"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 701,
+    "abbreviation": "DHS",
+    "name_es": "Dehesa",
+    "name_en": "Dehesa agroforestry"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 702,
+    "abbreviation": "OVD",
+    "name_es": "Olivar-Viñedo",
+    "name_en": "Olive groves and vineyards"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 703,
+    "abbreviation": "AAR",
+    "name_es": "Asentamiento Agrícola Residencial",
+    "name_en": "Agricultural residential settlement"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 704,
+    "abbreviation": "UER",
+    "name_es": "Huerta Familiar",
+    "name_en": "Household vegetable gardens"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 800,
+    "abbreviation": null,
+    "name_es": "Artificial",
+    "name_en": "Artificial land"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 810,
+    "abbreviation": null,
+    "name_es": "Urbano Mixto",
+    "name_en": "Mixed urban land"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 811,
+    "abbreviation": "UCS",
+    "name_es": "Casco",
+    "name_en": "Historic urban core"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 812,
+    "abbreviation": "UEN",
+    "name_es": "Ensanche",
+    "name_en": "Urban expansion area"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 813,
+    "abbreviation": "UDS",
+    "name_es": "Discontinuo",
+    "name_en": "Discontinuous urban fabric"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 820,
+    "abbreviation": null,
+    "name_es": "Industrial",
+    "name_en": "Industrial land"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 821,
+    "abbreviation": "IPO",
+    "name_es": "Polígono Industrial Ordenado",
+    "name_en": "Planned industrial estate"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 822,
+    "abbreviation": "IPS",
+    "name_es": "Polígono Industrial sin Ordenar",
+    "name_en": "Unplanned industrial estate"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 823,
+    "abbreviation": "IAS",
+    "name_es": "Industrial Aislada",
+    "name_en": "Isolated industrial development"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 830,
+    "abbreviation": null,
+    "name_es": "Primario",
+    "name_en": "Primary-sector land"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 831,
+    "abbreviation": "PAG",
+    "name_es": "Agrícola, Ganadero",
+    "name_en": "Agriculture and livestock"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 832,
+    "abbreviation": "PFT",
+    "name_es": "Forestal Primario",
+    "name_en": "Forestry"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 833,
+    "abbreviation": "PMX",
+    "name_es": "Minero Extractivo",
+    "name_en": "Mining and extraction"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 834,
+    "abbreviation": "PPS",
+    "name_es": "Piscifactoria",
+    "name_en": "Fish farms"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 840,
+    "abbreviation": null,
+    "name_es": "Terciario",
+    "name_en": "Service-sector land"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 841,
+    "abbreviation": "TCO",
+    "name_es": "Comercial y Oficinas",
+    "name_en": "Commercial and office facilities"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 842,
+    "abbreviation": "TCH",
+    "name_es": "Complejo Hotelero",
+    "name_en": "Hotel complexes"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 843,
+    "abbreviation": "TPR",
+    "name_es": "Parque Recreativo",
+    "name_en": "Recreational parks"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 844,
+    "abbreviation": "TCG",
+    "name_es": "Camping",
+    "name_en": "Campgrounds"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 850,
+    "abbreviation": null,
+    "name_es": "Equipamiento Dotacional",
+    "name_en": "Public and community facilities"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 851,
+    "abbreviation": "EAI",
+    "name_es": "Administrativo Institucional",
+    "name_en": "Administrative and institutional facilities"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 852,
+    "abbreviation": "ESN",
+    "name_es": "Sanitario",
+    "name_en": "Healthcare facilities"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 853,
+    "abbreviation": "ECM",
+    "name_es": "Cementerio",
+    "name_en": "Cemeteries"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 854,
+    "abbreviation": "EDU",
+    "name_es": "Educación",
+    "name_en": "Educational facilities"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 855,
+    "abbreviation": "EPN",
+    "name_es": "Penitenciario",
+    "name_en": "Correctional facilities"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 856,
+    "abbreviation": "ERG",
+    "name_es": "Religioso",
+    "name_en": "Religious facilities"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 857,
+    "abbreviation": "ECL",
+    "name_es": "Cultural",
+    "name_en": "Cultural facilities"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 858,
+    "abbreviation": "EDP",
+    "name_es": "Deportivo",
+    "name_en": "Sports facilities"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 859,
+    "abbreviation": "ECG",
+    "name_es": "Campo de Golf",
+    "name_en": "Golf courses"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 860,
+    "abbreviation": "EPU",
+    "name_es": "Parque Urbano",
+    "name_en": "Urban parks"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 870,
+    "abbreviation": null,
+    "name_es": "Infraestructuras",
+    "name_en": "Infrastructure"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 880,
+    "abbreviation": null,
+    "name_es": "Transporte",
+    "name_en": "Transport infrastructure"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 881,
+    "abbreviation": "NRV",
+    "name_es": "Red Viaria",
+    "name_en": "Road network"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 882,
+    "abbreviation": "NRF",
+    "name_es": "Red Ferroviaria",
+    "name_en": "Railway network"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 883,
+    "abbreviation": "NPO",
+    "name_es": "Portuario",
+    "name_en": "Port infrastructure"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 884,
+    "abbreviation": "NAP",
+    "name_es": "Aeroportuario",
+    "name_en": "Airport infrastructure"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 890,
+    "abbreviation": null,
+    "name_es": "Energía",
+    "name_en": "Energy infrastructure"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 891,
+    "abbreviation": "NEO",
+    "name_es": "Eólica",
+    "name_en": "Wind energy"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 892,
+    "abbreviation": "NSL",
+    "name_es": "Solar",
+    "name_en": "Solar energy"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 893,
+    "abbreviation": "NCL",
+    "name_es": "Nuclear",
+    "name_en": "Nuclear energy"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 894,
+    "abbreviation": "NEL",
+    "name_es": "Eléctrica",
+    "name_en": "Electrical infrastructure"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 895,
+    "abbreviation": "NTM",
+    "name_es": "Térmica",
+    "name_en": "Thermal energy"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 896,
+    "abbreviation": "NHD",
+    "name_es": "Hidroeléctrica",
+    "name_en": "Hydroelectric energy"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 897,
+    "abbreviation": "NGO",
+    "name_es": "Gaseoducto Oleoducto",
+    "name_en": "Gas and oil pipelines"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 900,
+    "abbreviation": "NTC",
+    "name_es": "Telecomunicaciones",
+    "name_en": "Telecommunications"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 910,
+    "abbreviation": null,
+    "name_es": "Suministro de Agua",
+    "name_en": "Water supply"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 911,
+    "abbreviation": "NDP",
+    "name_es": "Depuradoras y Potabilizadoras",
+    "name_en": "Wastewater and drinking water treatment plants"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 912,
+    "abbreviation": "NCC",
+    "name_es": "Conducciones y Canales",
+    "name_en": "Pipelines and canals"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 913,
+    "abbreviation": "NDS",
+    "name_es": "Desalinizadora",
+    "name_en": "Desalination plants"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 920,
+    "abbreviation": null,
+    "name_es": "Residuos",
+    "name_en": "Waste management"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 921,
+    "abbreviation": "NVE",
+    "name_es": "Vertederos y Escombreras",
+    "name_en": "Landfills and waste disposal sites"
+  },
+  {
+    "year": 2009,
+    "product": "SIOSE",
+    "code": 922,
+    "abbreviation": "NPT",
+    "name_es": "Plantas de Tratamiento",
+    "name_en": "Waste treatment plants"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 599,
+    "abbreviation": null,
+    "name_es": "Compuestas",
+    "name_en": "Composite land cover"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 99,
+    "abbreviation": null,
+    "name_es": "Simples",
+    "name_en": "Simple land cover"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 100,
+    "abbreviation": null,
+    "name_es": "Coberturas Artificiales",
+    "name_en": "Artificial land cover"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 101,
+    "abbreviation": "EDF",
+    "name_es": "Edificación",
+    "name_en": "Buildings"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 102,
+    "abbreviation": "ZAU",
+    "name_es": "Zona Verde Artificial y Arbolado Urbano",
+    "name_en": "Artificial green spaces and urban trees"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 103,
+    "abbreviation": "LAA",
+    "name_es": "Lámina de Agua Artificial",
+    "name_en": "Artificial water bodies"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 104,
+    "abbreviation": "VAP",
+    "name_es": "Vial, Aparcamiento o Zona Peatonal sin Vegetación",
+    "name_en": "Roads, parking and unvegetated pedestrian areas"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 111,
+    "abbreviation": "OCT",
+    "name_es": "Otras Construcciones",
+    "name_en": "Other structures"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 121,
+    "abbreviation": "SNE",
+    "name_es": "Suelo No Edificado",
+    "name_en": "Undeveloped land"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 131,
+    "abbreviation": "ZEV",
+    "name_es": "Zonas de Extracción o Vertido",
+    "name_en": "Extraction or dumping areas"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 200,
+    "abbreviation": null,
+    "name_es": "Cultivos",
+    "name_en": "Crops"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 210,
+    "abbreviation": null,
+    "name_es": "Cultivos Herbáceos",
+    "name_en": "Herbaceous crops"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 211,
+    "abbreviation": "CHA",
+    "name_es": "Arroz",
+    "name_en": "Rice"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 212,
+    "abbreviation": "CHL",
+    "name_es": "Cultivos Herbáceos distintos de Arroz",
+    "name_en": "Herbaceous crops other than rice"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 220,
+    "abbreviation": null,
+    "name_es": "Leñosos",
+    "name_en": "Woody crops"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 221,
+    "abbreviation": null,
+    "name_es": "Frutales",
+    "name_en": "Fruit trees"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 222,
+    "abbreviation": "LFC",
+    "name_es": "Frutales Cítricos",
+    "name_en": "Citrus fruit trees"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 223,
+    "abbreviation": "LFN",
+    "name_es": "Frutales No Cítricos",
+    "name_en": "Non-citrus fruit trees"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 231,
+    "abbreviation": "LVI",
+    "name_es": "Viñedo",
+    "name_en": "Vineyards"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 232,
+    "abbreviation": "LOL",
+    "name_es": "Olivar",
+    "name_en": "Olive groves"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 241,
+    "abbreviation": "LOC",
+    "name_es": "Otros Leñosos",
+    "name_en": "Other woody crops"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 290,
+    "abbreviation": "PRD",
+    "name_es": "Prados",
+    "name_en": "Meadows"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 300,
+    "abbreviation": "PST",
+    "name_es": "Pastizal",
+    "name_en": "Natural pasture"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 310,
+    "abbreviation": null,
+    "name_es": "Arbolado Forestal",
+    "name_en": "Forest tree cover"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 311,
+    "abbreviation": null,
+    "name_es": "Frondosas",
+    "name_en": "Broadleaf trees"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 312,
+    "abbreviation": "FDC",
+    "name_es": "Frondosas Caducifolias",
+    "name_en": "Deciduous broadleaf trees"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 313,
+    "abbreviation": "FDP",
+    "name_es": "Frondosas Perennifolias",
+    "name_en": "Evergreen broadleaf trees"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 316,
+    "abbreviation": "CNF",
+    "name_es": "Coniferas",
+    "name_en": "Conifers"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 320,
+    "abbreviation": "MTR",
+    "name_es": "Matorral",
+    "name_en": "Shrubland"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 330,
+    "abbreviation": null,
+    "name_es": "Terrenos sin Vegetación",
+    "name_en": "Land without vegetation"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 331,
+    "abbreviation": "PDA",
+    "name_es": "Playas, dunas y arenales",
+    "name_en": "Beaches, dunes and sandy areas"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 333,
+    "abbreviation": "SDN",
+    "name_es": "Suelo Desnudo",
+    "name_en": "Bare soil"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 334,
+    "abbreviation": "ZQM",
+    "name_es": "Zonas Quemadas",
+    "name_en": "Burned areas"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 335,
+    "abbreviation": "GNP",
+    "name_es": "Glaciares y Nieves permanentes",
+    "name_en": "Glaciers and permanent snow"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 336,
+    "abbreviation": "RMB",
+    "name_es": "Ramblas",
+    "name_en": "Ephemeral stream channels"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 350,
+    "abbreviation": null,
+    "name_es": "Roquedos",
+    "name_en": "Rocky areas"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 351,
+    "abbreviation": "ACM",
+    "name_es": "Acantilados Marinos",
+    "name_en": "Sea cliffs"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 352,
+    "abbreviation": "ARR",
+    "name_es": "Afloramientos Rocosos y Roquedos",
+    "name_en": "Rock outcrops and rocky areas"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 353,
+    "abbreviation": "CCH",
+    "name_es": "Canchales",
+    "name_en": "Scree slopes"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 354,
+    "abbreviation": "CLC",
+    "name_es": "Coladas Lávicas",
+    "name_en": "Lava flows"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 400,
+    "abbreviation": null,
+    "name_es": "Coberturas Húmedas",
+    "name_en": "Wetland cover"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 410,
+    "abbreviation": null,
+    "name_es": "Humedales Continentales",
+    "name_en": "Inland wetlands"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 411,
+    "abbreviation": "HPA",
+    "name_es": "Zonas Pantanosas",
+    "name_en": "Marshy areas"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 412,
+    "abbreviation": "HTU",
+    "name_es": "Turberas",
+    "name_en": "Peatlands"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 413,
+    "abbreviation": "HSA",
+    "name_es": "Salinas Continentales",
+    "name_en": "Inland salt pans"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 420,
+    "abbreviation": null,
+    "name_es": "Humedales Marinos",
+    "name_en": "Coastal wetlands"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 421,
+    "abbreviation": "HMA",
+    "name_es": "Marismas",
+    "name_en": "Salt marshes"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 422,
+    "abbreviation": "HSM",
+    "name_es": "Salinas Marinas",
+    "name_en": "Coastal salt pans"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 500,
+    "abbreviation": null,
+    "name_es": "Coberturas de Agua",
+    "name_en": "Water cover"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 510,
+    "abbreviation": null,
+    "name_es": "Aguas Continentales",
+    "name_en": "Inland waters"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 511,
+    "abbreviation": "ACU",
+    "name_es": "Cursos de Agua",
+    "name_en": "Watercourses"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 512,
+    "abbreviation": null,
+    "name_es": "Láminas de Agua",
+    "name_en": "Water bodies"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 513,
+    "abbreviation": "ALG",
+    "name_es": "Lagos y Lagunas",
+    "name_en": "Lakes and lagoons"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 514,
+    "abbreviation": "AEM",
+    "name_es": "Embalses",
+    "name_en": "Reservoirs"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 520,
+    "abbreviation": null,
+    "name_es": "Aguas Marinas",
+    "name_en": "Marine waters"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 521,
+    "abbreviation": "ALC",
+    "name_es": "Lagunas Costeras",
+    "name_en": "Coastal lagoons"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 522,
+    "abbreviation": "AES",
+    "name_es": "Estuarios",
+    "name_en": "Estuaries"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 523,
+    "abbreviation": "AMO",
+    "name_es": "Mares y Océanos",
+    "name_en": "Seas and oceans"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 600,
+    "abbreviation": null,
+    "name_es": "No Predefinida",
+    "name_en": "Non-predefined composite cover"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 700,
+    "abbreviation": null,
+    "name_es": "Predefinida",
+    "name_en": "Predefined composite cover"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 701,
+    "abbreviation": "DHS",
+    "name_es": "Dehesa",
+    "name_en": "Dehesa agroforestry"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 702,
+    "abbreviation": "OVD",
+    "name_es": "Olivar-Viñedo",
+    "name_en": "Olive groves and vineyards"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 703,
+    "abbreviation": "AAR",
+    "name_es": "Asentamiento Agrícola Residencial",
+    "name_en": "Agricultural residential settlement"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 704,
+    "abbreviation": "UER",
+    "name_es": "Huerta Familiar",
+    "name_en": "Household vegetable gardens"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 800,
+    "abbreviation": null,
+    "name_es": "Artificial",
+    "name_en": "Artificial land"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 810,
+    "abbreviation": null,
+    "name_es": "Urbano Mixto",
+    "name_en": "Mixed urban land"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 811,
+    "abbreviation": "UCS",
+    "name_es": "Casco",
+    "name_en": "Historic urban core"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 812,
+    "abbreviation": "UEN",
+    "name_es": "Ensanche",
+    "name_en": "Urban expansion area"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 813,
+    "abbreviation": "UDS",
+    "name_es": "Discontinuo",
+    "name_en": "Discontinuous urban fabric"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 820,
+    "abbreviation": null,
+    "name_es": "Industrial",
+    "name_en": "Industrial land"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 821,
+    "abbreviation": "IPO",
+    "name_es": "Polígono Industrial Ordenado",
+    "name_en": "Planned industrial estate"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 822,
+    "abbreviation": "IPS",
+    "name_es": "Polígono Industrial sin Ordenar",
+    "name_en": "Unplanned industrial estate"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 823,
+    "abbreviation": "IAS",
+    "name_es": "Industrial Aislada",
+    "name_en": "Isolated industrial development"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 830,
+    "abbreviation": null,
+    "name_es": "Primario",
+    "name_en": "Primary-sector land"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 831,
+    "abbreviation": "PAG",
+    "name_es": "Agrícola, Ganadero",
+    "name_en": "Agriculture and livestock"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 832,
+    "abbreviation": "PFT",
+    "name_es": "Forestal Primario",
+    "name_en": "Forestry"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 833,
+    "abbreviation": "PMX",
+    "name_es": "Minero Extractivo",
+    "name_en": "Mining and extraction"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 834,
+    "abbreviation": "PPS",
+    "name_es": "Piscifactoria",
+    "name_en": "Fish farms"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 840,
+    "abbreviation": null,
+    "name_es": "Terciario",
+    "name_en": "Service-sector land"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 841,
+    "abbreviation": "TCO",
+    "name_es": "Comercial y Oficinas",
+    "name_en": "Commercial and office facilities"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 842,
+    "abbreviation": "TCH",
+    "name_es": "Complejo Hotelero",
+    "name_en": "Hotel complexes"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 843,
+    "abbreviation": "TPR",
+    "name_es": "Parque Recreativo",
+    "name_en": "Recreational parks"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 844,
+    "abbreviation": "TCG",
+    "name_es": "Camping",
+    "name_en": "Campgrounds"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 850,
+    "abbreviation": null,
+    "name_es": "Equipamiento Dotacional",
+    "name_en": "Public and community facilities"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 851,
+    "abbreviation": "EAI",
+    "name_es": "Administrativo Institucional",
+    "name_en": "Administrative and institutional facilities"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 852,
+    "abbreviation": "ESN",
+    "name_es": "Sanitario",
+    "name_en": "Healthcare facilities"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 853,
+    "abbreviation": "ECM",
+    "name_es": "Cementerio",
+    "name_en": "Cemeteries"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 854,
+    "abbreviation": "EDU",
+    "name_es": "Educación",
+    "name_en": "Educational facilities"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 855,
+    "abbreviation": "EPN",
+    "name_es": "Penitenciario",
+    "name_en": "Correctional facilities"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 856,
+    "abbreviation": "ERG",
+    "name_es": "Religioso",
+    "name_en": "Religious facilities"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 857,
+    "abbreviation": "ECL",
+    "name_es": "Cultural",
+    "name_en": "Cultural facilities"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 858,
+    "abbreviation": "EDP",
+    "name_es": "Deportivo",
+    "name_en": "Sports facilities"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 859,
+    "abbreviation": "ECG",
+    "name_es": "Campo de Golf",
+    "name_en": "Golf courses"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 860,
+    "abbreviation": "EPU",
+    "name_es": "Parque Urbano",
+    "name_en": "Urban parks"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 870,
+    "abbreviation": null,
+    "name_es": "Infraestructuras",
+    "name_en": "Infrastructure"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 880,
+    "abbreviation": null,
+    "name_es": "Transporte",
+    "name_en": "Transport infrastructure"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 881,
+    "abbreviation": "NRV",
+    "name_es": "Red Viaria",
+    "name_en": "Road network"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 882,
+    "abbreviation": "NRF",
+    "name_es": "Red Ferroviaria",
+    "name_en": "Railway network"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 883,
+    "abbreviation": "NPO",
+    "name_es": "Portuario",
+    "name_en": "Port infrastructure"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 884,
+    "abbreviation": "NAP",
+    "name_es": "Aeroportuario",
+    "name_en": "Airport infrastructure"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 890,
+    "abbreviation": null,
+    "name_es": "Energía",
+    "name_en": "Energy infrastructure"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 891,
+    "abbreviation": "NEO",
+    "name_es": "Eólica",
+    "name_en": "Wind energy"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 892,
+    "abbreviation": "NSL",
+    "name_es": "Solar",
+    "name_en": "Solar energy"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 893,
+    "abbreviation": "NCL",
+    "name_es": "Nuclear",
+    "name_en": "Nuclear energy"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 894,
+    "abbreviation": "NEL",
+    "name_es": "Eléctrica",
+    "name_en": "Electrical infrastructure"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 895,
+    "abbreviation": "NTM",
+    "name_es": "Térmica",
+    "name_en": "Thermal energy"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 896,
+    "abbreviation": "NHD",
+    "name_es": "Hidroeléctrica",
+    "name_en": "Hydroelectric energy"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 897,
+    "abbreviation": "NGO",
+    "name_es": "Gaseoducto Oleoducto",
+    "name_en": "Gas and oil pipelines"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 900,
+    "abbreviation": "NTC",
+    "name_es": "Telecomunicaciones",
+    "name_en": "Telecommunications"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 910,
+    "abbreviation": null,
+    "name_es": "Suministro de Agua",
+    "name_en": "Water supply"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 911,
+    "abbreviation": "NDP",
+    "name_es": "Depuradoras y Potabilizadoras",
+    "name_en": "Wastewater and drinking water treatment plants"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 912,
+    "abbreviation": "NCC",
+    "name_es": "Conducciones y Canales",
+    "name_en": "Pipelines and canals"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 913,
+    "abbreviation": "NDS",
+    "name_es": "Desalinizadora",
+    "name_en": "Desalination plants"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 920,
+    "abbreviation": null,
+    "name_es": "Residuos",
+    "name_en": "Waste management"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 921,
+    "abbreviation": "NVE",
+    "name_es": "Vertederos y Escombreras",
+    "name_en": "Landfills and waste disposal sites"
+  },
+  {
+    "year": 2011,
+    "product": "SIOSE",
+    "code": 922,
+    "abbreviation": "NPT",
+    "name_es": "Plantas de Tratamiento",
+    "name_en": "Waste treatment plants"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 599,
+    "abbreviation": null,
+    "name_es": "Compuestas",
+    "name_en": "Composite land cover"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 99,
+    "abbreviation": null,
+    "name_es": "Simples",
+    "name_en": "Simple land cover"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 100,
+    "abbreviation": null,
+    "name_es": "Coberturas Artificiales",
+    "name_en": "Artificial land cover"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 101,
+    "abbreviation": "EDF",
+    "name_es": "Edificación",
+    "name_en": "Buildings"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 102,
+    "abbreviation": "ZAU",
+    "name_es": "Zona Verde Artificial y Arbolado Urbano",
+    "name_en": "Artificial green spaces and urban trees"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 103,
+    "abbreviation": "LAA",
+    "name_es": "Lámina de Agua Artificial",
+    "name_en": "Artificial water bodies"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 104,
+    "abbreviation": "VAP",
+    "name_es": "Vial, Aparcamiento o Zona Peatonal sin Vegetación",
+    "name_en": "Roads, parking and unvegetated pedestrian areas"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 111,
+    "abbreviation": "OCT",
+    "name_es": "Otras Construcciones",
+    "name_en": "Other structures"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 121,
+    "abbreviation": "SNE",
+    "name_es": "Suelo No Edificado",
+    "name_en": "Undeveloped land"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 131,
+    "abbreviation": "ZEV",
+    "name_es": "Zonas de Extracción o Vertido",
+    "name_en": "Extraction or dumping areas"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 200,
+    "abbreviation": null,
+    "name_es": "Cultivos",
+    "name_en": "Crops"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 210,
+    "abbreviation": null,
+    "name_es": "Cultivos Herbáceos",
+    "name_en": "Herbaceous crops"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 211,
+    "abbreviation": "CHA",
+    "name_es": "Arroz",
+    "name_en": "Rice"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 212,
+    "abbreviation": "CHL",
+    "name_es": "Cultivos Herbáceos distintos de Arroz",
+    "name_en": "Herbaceous crops other than rice"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 220,
+    "abbreviation": null,
+    "name_es": "Leñosos",
+    "name_en": "Woody crops"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 221,
+    "abbreviation": null,
+    "name_es": "Frutales",
+    "name_en": "Fruit trees"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 222,
+    "abbreviation": "LFC",
+    "name_es": "Frutales Cítricos",
+    "name_en": "Citrus fruit trees"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 223,
+    "abbreviation": "LFN",
+    "name_es": "Frutales No Cítricos",
+    "name_en": "Non-citrus fruit trees"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 231,
+    "abbreviation": "LVI",
+    "name_es": "Viñedo",
+    "name_en": "Vineyards"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 232,
+    "abbreviation": "LOL",
+    "name_es": "Olivar",
+    "name_en": "Olive groves"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 241,
+    "abbreviation": "LOC",
+    "name_es": "Otros Leñosos",
+    "name_en": "Other woody crops"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 290,
+    "abbreviation": "PRD",
+    "name_es": "Prados",
+    "name_en": "Meadows"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 300,
+    "abbreviation": "PST",
+    "name_es": "Pastizal",
+    "name_en": "Natural pasture"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 310,
+    "abbreviation": null,
+    "name_es": "Arbolado Forestal",
+    "name_en": "Forest tree cover"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 311,
+    "abbreviation": null,
+    "name_es": "Frondosas",
+    "name_en": "Broadleaf trees"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 312,
+    "abbreviation": "FDC",
+    "name_es": "Frondosas Caducifolias",
+    "name_en": "Deciduous broadleaf trees"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 313,
+    "abbreviation": "FDP",
+    "name_es": "Frondosas Perennifolias",
+    "name_en": "Evergreen broadleaf trees"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 316,
+    "abbreviation": "CNF",
+    "name_es": "Coniferas",
+    "name_en": "Conifers"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 320,
+    "abbreviation": "MTR",
+    "name_es": "Matorral",
+    "name_en": "Shrubland"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 330,
+    "abbreviation": null,
+    "name_es": "Terrenos sin Vegetación",
+    "name_en": "Land without vegetation"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 331,
+    "abbreviation": "PDA",
+    "name_es": "Playas, dunas y arenales",
+    "name_en": "Beaches, dunes and sandy areas"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 333,
+    "abbreviation": "SDN",
+    "name_es": "Suelo Desnudo",
+    "name_en": "Bare soil"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 334,
+    "abbreviation": "ZQM",
+    "name_es": "Zonas Quemadas",
+    "name_en": "Burned areas"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 335,
+    "abbreviation": "GNP",
+    "name_es": "Glaciares y Nieves permanentes",
+    "name_en": "Glaciers and permanent snow"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 336,
+    "abbreviation": "RMB",
+    "name_es": "Ramblas",
+    "name_en": "Ephemeral stream channels"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 350,
+    "abbreviation": null,
+    "name_es": "Roquedos",
+    "name_en": "Rocky areas"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 351,
+    "abbreviation": "ACM",
+    "name_es": "Acantilados Marinos",
+    "name_en": "Sea cliffs"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 352,
+    "abbreviation": "ARR",
+    "name_es": "Afloramientos Rocosos y Roquedos",
+    "name_en": "Rock outcrops and rocky areas"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 353,
+    "abbreviation": "CCH",
+    "name_es": "Canchales",
+    "name_en": "Scree slopes"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 354,
+    "abbreviation": "CLC",
+    "name_es": "Coladas Lávicas",
+    "name_en": "Lava flows"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 400,
+    "abbreviation": null,
+    "name_es": "Coberturas Húmedas",
+    "name_en": "Wetland cover"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 410,
+    "abbreviation": null,
+    "name_es": "Humedales Continentales",
+    "name_en": "Inland wetlands"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 411,
+    "abbreviation": "HPA",
+    "name_es": "Zonas Pantanosas",
+    "name_en": "Marshy areas"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 412,
+    "abbreviation": "HTU",
+    "name_es": "Turberas",
+    "name_en": "Peatlands"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 413,
+    "abbreviation": "HSA",
+    "name_es": "Salinas Continentales",
+    "name_en": "Inland salt pans"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 420,
+    "abbreviation": null,
+    "name_es": "Humedales Marinos",
+    "name_en": "Coastal wetlands"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 421,
+    "abbreviation": "HMA",
+    "name_es": "Marismas",
+    "name_en": "Salt marshes"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 422,
+    "abbreviation": "HSM",
+    "name_es": "Salinas Marinas",
+    "name_en": "Coastal salt pans"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 500,
+    "abbreviation": null,
+    "name_es": "Coberturas de Agua",
+    "name_en": "Water cover"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 510,
+    "abbreviation": null,
+    "name_es": "Aguas Continentales",
+    "name_en": "Inland waters"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 511,
+    "abbreviation": "ACU",
+    "name_es": "Cursos de Agua",
+    "name_en": "Watercourses"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 512,
+    "abbreviation": null,
+    "name_es": "Láminas de Agua",
+    "name_en": "Water bodies"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 513,
+    "abbreviation": "ALG",
+    "name_es": "Lagos y Lagunas",
+    "name_en": "Lakes and lagoons"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 514,
+    "abbreviation": "AEM",
+    "name_es": "Embalses",
+    "name_en": "Reservoirs"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 520,
+    "abbreviation": null,
+    "name_es": "Aguas Marinas",
+    "name_en": "Marine waters"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 521,
+    "abbreviation": "ALC",
+    "name_es": "Lagunas Costeras",
+    "name_en": "Coastal lagoons"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 522,
+    "abbreviation": "AES",
+    "name_es": "Estuarios",
+    "name_en": "Estuaries"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 523,
+    "abbreviation": "AMO",
+    "name_es": "Mares y Océanos",
+    "name_en": "Seas and oceans"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 600,
+    "abbreviation": null,
+    "name_es": "No Predefinida",
+    "name_en": "Non-predefined composite cover"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 700,
+    "abbreviation": null,
+    "name_es": "Predefinida",
+    "name_en": "Predefined composite cover"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 701,
+    "abbreviation": "DHS",
+    "name_es": "Dehesa",
+    "name_en": "Dehesa agroforestry"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 702,
+    "abbreviation": "OVD",
+    "name_es": "Olivar-Viñedo",
+    "name_en": "Olive groves and vineyards"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 703,
+    "abbreviation": "AAR",
+    "name_es": "Asentamiento Agrícola Residencial",
+    "name_en": "Agricultural residential settlement"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 704,
+    "abbreviation": "UER",
+    "name_es": "Huerta Familiar",
+    "name_en": "Household vegetable gardens"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 800,
+    "abbreviation": null,
+    "name_es": "Artificial",
+    "name_en": "Artificial land"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 810,
+    "abbreviation": null,
+    "name_es": "Urbano Mixto",
+    "name_en": "Mixed urban land"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 811,
+    "abbreviation": "UCS",
+    "name_es": "Casco",
+    "name_en": "Historic urban core"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 812,
+    "abbreviation": "UEN",
+    "name_es": "Ensanche",
+    "name_en": "Urban expansion area"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 813,
+    "abbreviation": "UDS",
+    "name_es": "Discontinuo",
+    "name_en": "Discontinuous urban fabric"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 820,
+    "abbreviation": null,
+    "name_es": "Industrial",
+    "name_en": "Industrial land"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 821,
+    "abbreviation": "IPO",
+    "name_es": "Polígono Industrial Ordenado",
+    "name_en": "Planned industrial estate"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 822,
+    "abbreviation": "IPS",
+    "name_es": "Polígono Industrial sin Ordenar",
+    "name_en": "Unplanned industrial estate"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 823,
+    "abbreviation": "IAS",
+    "name_es": "Industrial Aislada",
+    "name_en": "Isolated industrial development"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 830,
+    "abbreviation": null,
+    "name_es": "Primario",
+    "name_en": "Primary-sector land"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 831,
+    "abbreviation": "PAG",
+    "name_es": "Agrícola, Ganadero",
+    "name_en": "Agriculture and livestock"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 832,
+    "abbreviation": "PFT",
+    "name_es": "Forestal Primario",
+    "name_en": "Forestry"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 833,
+    "abbreviation": "PMX",
+    "name_es": "Minero Extractivo",
+    "name_en": "Mining and extraction"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 834,
+    "abbreviation": "PPS",
+    "name_es": "Piscifactoria",
+    "name_en": "Fish farms"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 840,
+    "abbreviation": null,
+    "name_es": "Terciario",
+    "name_en": "Service-sector land"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 841,
+    "abbreviation": "TCO",
+    "name_es": "Comercial y Oficinas",
+    "name_en": "Commercial and office facilities"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 842,
+    "abbreviation": "TCH",
+    "name_es": "Complejo Hotelero",
+    "name_en": "Hotel complexes"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 843,
+    "abbreviation": "TPR",
+    "name_es": "Parque Recreativo",
+    "name_en": "Recreational parks"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 844,
+    "abbreviation": "TCG",
+    "name_es": "Camping",
+    "name_en": "Campgrounds"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 850,
+    "abbreviation": null,
+    "name_es": "Equipamiento Dotacional",
+    "name_en": "Public and community facilities"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 851,
+    "abbreviation": "EAI",
+    "name_es": "Administrativo Institucional",
+    "name_en": "Administrative and institutional facilities"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 852,
+    "abbreviation": "ESN",
+    "name_es": "Sanitario",
+    "name_en": "Healthcare facilities"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 853,
+    "abbreviation": "ECM",
+    "name_es": "Cementerio",
+    "name_en": "Cemeteries"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 854,
+    "abbreviation": "EDU",
+    "name_es": "Educación",
+    "name_en": "Educational facilities"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 855,
+    "abbreviation": "EPN",
+    "name_es": "Penitenciario",
+    "name_en": "Correctional facilities"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 856,
+    "abbreviation": "ERG",
+    "name_es": "Religioso",
+    "name_en": "Religious facilities"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 857,
+    "abbreviation": "ECL",
+    "name_es": "Cultural",
+    "name_en": "Cultural facilities"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 858,
+    "abbreviation": "EDP",
+    "name_es": "Deportivo",
+    "name_en": "Sports facilities"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 859,
+    "abbreviation": "ECG",
+    "name_es": "Campo de Golf",
+    "name_en": "Golf courses"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 860,
+    "abbreviation": "EPU",
+    "name_es": "Parque Urbano",
+    "name_en": "Urban parks"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 870,
+    "abbreviation": null,
+    "name_es": "Infraestructuras",
+    "name_en": "Infrastructure"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 880,
+    "abbreviation": null,
+    "name_es": "Transporte",
+    "name_en": "Transport infrastructure"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 881,
+    "abbreviation": "NRV",
+    "name_es": "Red Viaria",
+    "name_en": "Road network"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 882,
+    "abbreviation": "NRF",
+    "name_es": "Red Ferroviaria",
+    "name_en": "Railway network"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 883,
+    "abbreviation": "NPO",
+    "name_es": "Portuario",
+    "name_en": "Port infrastructure"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 884,
+    "abbreviation": "NAP",
+    "name_es": "Aeroportuario",
+    "name_en": "Airport infrastructure"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 890,
+    "abbreviation": null,
+    "name_es": "Energía",
+    "name_en": "Energy infrastructure"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 891,
+    "abbreviation": "NEO",
+    "name_es": "Eólica",
+    "name_en": "Wind energy"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 892,
+    "abbreviation": "NSL",
+    "name_es": "Solar",
+    "name_en": "Solar energy"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 893,
+    "abbreviation": "NCL",
+    "name_es": "Nuclear",
+    "name_en": "Nuclear energy"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 894,
+    "abbreviation": "NEL",
+    "name_es": "Eléctrica",
+    "name_en": "Electrical infrastructure"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 895,
+    "abbreviation": "NTM",
+    "name_es": "Térmica",
+    "name_en": "Thermal energy"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 896,
+    "abbreviation": "NHD",
+    "name_es": "Hidroeléctrica",
+    "name_en": "Hydroelectric energy"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 897,
+    "abbreviation": "NGO",
+    "name_es": "Gaseoducto Oleoducto",
+    "name_en": "Gas and oil pipelines"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 900,
+    "abbreviation": "NTC",
+    "name_es": "Telecomunicaciones",
+    "name_en": "Telecommunications"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 910,
+    "abbreviation": null,
+    "name_es": "Suministro de Agua",
+    "name_en": "Water supply"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 911,
+    "abbreviation": "NDP",
+    "name_es": "Depuradoras y Potabilizadoras",
+    "name_en": "Wastewater and drinking water treatment plants"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 912,
+    "abbreviation": "NCC",
+    "name_es": "Conducciones y Canales",
+    "name_en": "Pipelines and canals"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 913,
+    "abbreviation": "NDS",
+    "name_es": "Desalinizadora",
+    "name_en": "Desalination plants"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 920,
+    "abbreviation": null,
+    "name_es": "Residuos",
+    "name_en": "Waste management"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 921,
+    "abbreviation": "NVE",
+    "name_es": "Vertederos y Escombreras",
+    "name_en": "Landfills and waste disposal sites"
+  },
+  {
+    "year": 2014,
+    "product": "SIOSE",
+    "code": 922,
+    "abbreviation": "NPT",
+    "name_es": "Plantas de Tratamiento",
+    "name_en": "Waste treatment plants"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 101,
+    "abbreviation": "EDF",
+    "name_es": "Edificación",
+    "name_en": "Buildings"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 102,
+    "abbreviation": "ZAU",
+    "name_es": "Zona verde artificial y arbolado urbano",
+    "name_en": "Artificial green spaces and urban trees"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 104,
+    "abbreviation": "PAV",
+    "name_es": "Zonas pavimentadas o selladas",
+    "name_en": "Paved or sealed surfaces"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 105,
+    "abbreviation": "PSC",
+    "name_es": "Piscina",
+    "name_en": "Swimming pools"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 106,
+    "abbreviation": "BET",
+    "name_es": "Balsas y estanques",
+    "name_en": "Ponds and basins"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 111,
+    "abbreviation": "OCT",
+    "name_es": "Otras construcciones",
+    "name_en": "Other structures"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 112,
+    "abbreviation": "DEP",
+    "name_es": "Construcción deportiva",
+    "name_en": "Sports structures"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 121,
+    "abbreviation": "SNE",
+    "name_es": "Suelo no edificado",
+    "name_en": "Undeveloped land"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 122,
+    "abbreviation": "ZAB",
+    "name_es": "Zona abierta",
+    "name_en": "Open areas"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 132,
+    "abbreviation": "ZEX",
+    "name_es": "Zonas de extracción",
+    "name_en": "Extraction areas"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 133,
+    "abbreviation": "ZEV",
+    "name_es": "Zonas de vertido",
+    "name_en": "Dumping areas"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 140,
+    "abbreviation": "RTT",
+    "name_es": "Red de transporte terrestre sin catalogar",
+    "name_en": "Unclassified land transport network"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 141,
+    "abbreviation": "AUT",
+    "name_es": "Autopistas y autovías",
+    "name_en": "Motorways and expressways"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 142,
+    "abbreviation": "CAR",
+    "name_es": "Carreteras",
+    "name_en": "Roads"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 143,
+    "abbreviation": "VIU",
+    "name_es": "Vías urbanas",
+    "name_en": "Urban streets"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 144,
+    "abbreviation": "CAM",
+    "name_es": "Caminos y sendas",
+    "name_en": "Tracks and paths"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 145,
+    "abbreviation": "VFC",
+    "name_es": "Vías de ferrocarril",
+    "name_en": "Railways"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 200,
+    "abbreviation": "CUL",
+    "name_es": "Cultivos",
+    "name_en": "Crops"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 210,
+    "abbreviation": "CHE",
+    "name_es": "Cultivos herbáceos",
+    "name_en": "Herbaceous crops"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 222,
+    "abbreviation": "LFC",
+    "name_es": "Frutales cítricos",
+    "name_en": "Citrus fruit trees"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 223,
+    "abbreviation": "LFN",
+    "name_es": "Frutales no cítricos",
+    "name_en": "Non-citrus fruit trees"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 224,
+    "abbreviation": "LFS",
+    "name_es": "Frutos secos",
+    "name_en": "Nut crops"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 231,
+    "abbreviation": "LVI",
+    "name_es": "Viñedo",
+    "name_en": "Vineyards"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 232,
+    "abbreviation": "LOL",
+    "name_es": "Olivar",
+    "name_en": "Olive groves"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 241,
+    "abbreviation": "LOP",
+    "name_es": "Otros cultivos permanentes",
+    "name_en": "Other permanent crops"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 251,
+    "abbreviation": "LVO",
+    "name_es": "Viñedo-olivar",
+    "name_en": "Vineyards and olive groves"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 252,
+    "abbreviation": "LVF",
+    "name_es": "Viñedo-frutal",
+    "name_en": "Vineyards and fruit trees"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 253,
+    "abbreviation": "LFV",
+    "name_es": "Frutos secos y viñedo",
+    "name_en": "Nut crops and vineyards"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 254,
+    "abbreviation": "LCV",
+    "name_es": "Asociación cítricos-viñedo",
+    "name_en": "Citrus trees and vineyards"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 255,
+    "abbreviation": "LFL",
+    "name_es": "Frutos secos y olivar",
+    "name_en": "Nut crops and olive groves"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 256,
+    "abbreviation": "LOF",
+    "name_es": "Olivar-frutal",
+    "name_en": "Olive groves and fruit trees"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 257,
+    "abbreviation": "LOC",
+    "name_es": "Asociación olivar-cítricos",
+    "name_en": "Olive groves and citrus trees"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 258,
+    "abbreviation": "LCF",
+    "name_es": "Asociación cítricos-frutales",
+    "name_en": "Citrus trees and other fruit trees"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 259,
+    "abbreviation": "LCS",
+    "name_es": "Asociación cítricos-frutales de cáscara",
+    "name_en": "Citrus trees and nut crops"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 260,
+    "abbreviation": "LFF",
+    "name_es": "Asociación frutales-frutales de cáscara",
+    "name_en": "Fruit trees and nut crops"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 280,
+    "abbreviation": "HUE",
+    "name_es": "Huerta",
+    "name_en": "Market gardens"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 290,
+    "abbreviation": "PRD",
+    "name_es": "Prados",
+    "name_en": "Meadows"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 300,
+    "abbreviation": "PST",
+    "name_es": "Pastizal",
+    "name_en": "Natural pasture"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 301,
+    "abbreviation": "PMT",
+    "name_es": "Pastizal-matorral",
+    "name_en": "Pasture and shrubland"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 302,
+    "abbreviation": "PPA",
+    "name_es": "Pasto arbolado",
+    "name_en": "Wooded pasture"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 310,
+    "abbreviation": "ARB",
+    "name_es": "Arbolado",
+    "name_en": "Tree cover"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 312,
+    "abbreviation": "FDC",
+    "name_es": "Frondosas caducifolias",
+    "name_en": "Deciduous broadleaf trees"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 313,
+    "abbreviation": "FDP",
+    "name_es": "Frondosas perennifolias",
+    "name_en": "Evergreen broadleaf trees"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 316,
+    "abbreviation": "CNF",
+    "name_es": "Coníferas",
+    "name_en": "Conifers"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 320,
+    "abbreviation": "MTR",
+    "name_es": "Matorral",
+    "name_en": "Shrubland"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 330,
+    "abbreviation": "TEV",
+    "name_es": "Terrenos con escasa o nula vegetación",
+    "name_en": "Land with sparse or no vegetation"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 331,
+    "abbreviation": "PDA",
+    "name_es": "Playas, dunas y arenales",
+    "name_en": "Beaches, dunes and sandy areas"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 335,
+    "abbreviation": "GNP",
+    "name_es": "Glaciares y nieves permanentes",
+    "name_en": "Glaciers and permanent snow"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 351,
+    "abbreviation": "ACM",
+    "name_es": "Acantilados marinos",
+    "name_en": "Sea cliffs"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 354,
+    "abbreviation": "COL",
+    "name_es": "Coladas lávicas",
+    "name_en": "Lava flows"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 400,
+    "abbreviation": "HUM",
+    "name_es": "Coberturas húmedas",
+    "name_en": "Wetland cover"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 412,
+    "abbreviation": "HTU",
+    "name_es": "Turberas",
+    "name_en": "Peatlands"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 421,
+    "abbreviation": "HMA",
+    "name_es": "Marismas",
+    "name_en": "Salt marshes"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 423,
+    "abbreviation": "HSA",
+    "name_es": "Salinas",
+    "name_en": "Salt pans"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 500,
+    "abbreviation": "AGU",
+    "name_es": "Coberturas de agua",
+    "name_en": "Water cover"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 511,
+    "abbreviation": "ACU",
+    "name_es": "Cursos de agua",
+    "name_en": "Watercourses"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 513,
+    "abbreviation": "ALG",
+    "name_es": "Lagos y lagunas",
+    "name_en": "Lakes and lagoons"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 514,
+    "abbreviation": "AEM",
+    "name_es": "Embalses",
+    "name_en": "Reservoirs"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 515,
+    "abbreviation": "ACA",
+    "name_es": "Canales",
+    "name_en": "Canals"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 522,
+    "abbreviation": "AES",
+    "name_es": "Estuarios",
+    "name_en": "Estuaries"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 523,
+    "abbreviation": "AMO",
+    "name_es": "Mares y océanos",
+    "name_en": "Seas and oceans"
+  },
+  {
+    "year": 2017,
+    "product": "SIOSE AR",
+    "code": 999,
+    "abbreviation": "DSC",
+    "name_es": "Desconocido",
+    "name_en": "Unknown"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 101,
+    "abbreviation": "EDF",
+    "name_es": "Edificación",
+    "name_en": "Buildings"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 102,
+    "abbreviation": "ZAU",
+    "name_es": "Zona verde artificial y arbolado urbano",
+    "name_en": "Artificial green spaces and urban trees"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 104,
+    "abbreviation": "PAV",
+    "name_es": "Zonas pavimentadas o selladas",
+    "name_en": "Paved or sealed surfaces"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 105,
+    "abbreviation": "PSC",
+    "name_es": "Piscina",
+    "name_en": "Swimming pools"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 106,
+    "abbreviation": "BET",
+    "name_es": "Balsas y estanques",
+    "name_en": "Ponds and basins"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 111,
+    "abbreviation": "OCT",
+    "name_es": "Otras construcciones",
+    "name_en": "Other structures"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 112,
+    "abbreviation": "DEP",
+    "name_es": "Construcción deportiva",
+    "name_en": "Sports structures"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 121,
+    "abbreviation": "SNE",
+    "name_es": "Suelo no edificado",
+    "name_en": "Undeveloped land"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 122,
+    "abbreviation": "ZAB",
+    "name_es": "Zona abierta",
+    "name_en": "Open areas"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 132,
+    "abbreviation": "ZEX",
+    "name_es": "Zonas de extracción",
+    "name_en": "Extraction areas"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 133,
+    "abbreviation": "ZEV",
+    "name_es": "Zonas de vertido",
+    "name_en": "Dumping areas"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 140,
+    "abbreviation": "RTT",
+    "name_es": "Red de transporte terrestre sin catalogar",
+    "name_en": "Unclassified land transport network"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 141,
+    "abbreviation": "AUT",
+    "name_es": "Autopistas y autovías",
+    "name_en": "Motorways and expressways"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 142,
+    "abbreviation": "CAR",
+    "name_es": "Carreteras",
+    "name_en": "Roads"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 143,
+    "abbreviation": "VIU",
+    "name_es": "Vías urbanas",
+    "name_en": "Urban streets"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 144,
+    "abbreviation": "CAM",
+    "name_es": "Caminos y sendas",
+    "name_en": "Tracks and paths"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 145,
+    "abbreviation": "VFC",
+    "name_es": "Vías de ferrocarril",
+    "name_en": "Railways"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 200,
+    "abbreviation": "CUL",
+    "name_es": "Cultivos",
+    "name_en": "Crops"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 210,
+    "abbreviation": "CHE",
+    "name_es": "Cultivos herbáceos",
+    "name_en": "Herbaceous crops"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 222,
+    "abbreviation": "LFC",
+    "name_es": "Frutales cítricos",
+    "name_en": "Citrus fruit trees"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 223,
+    "abbreviation": "LFN",
+    "name_es": "Frutales no cítricos",
+    "name_en": "Non-citrus fruit trees"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 224,
+    "abbreviation": "LFS",
+    "name_es": "Frutos secos",
+    "name_en": "Nut crops"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 231,
+    "abbreviation": "LVI",
+    "name_es": "Viñedo",
+    "name_en": "Vineyards"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 232,
+    "abbreviation": "LOL",
+    "name_es": "Olivar",
+    "name_en": "Olive groves"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 241,
+    "abbreviation": "LOP",
+    "name_es": "Otros cultivos permanentes",
+    "name_en": "Other permanent crops"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 251,
+    "abbreviation": "LVO",
+    "name_es": "Viñedo-olivar",
+    "name_en": "Vineyards and olive groves"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 252,
+    "abbreviation": "LVF",
+    "name_es": "Viñedo-frutal",
+    "name_en": "Vineyards and fruit trees"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 253,
+    "abbreviation": "LFV",
+    "name_es": "Frutos secos y viñedo",
+    "name_en": "Nut crops and vineyards"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 254,
+    "abbreviation": "LCV",
+    "name_es": "Asociación cítricos-viñedo",
+    "name_en": "Citrus trees and vineyards"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 255,
+    "abbreviation": "LFL",
+    "name_es": "Frutos secos y olivar",
+    "name_en": "Nut crops and olive groves"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 256,
+    "abbreviation": "LOF",
+    "name_es": "Olivar-frutal",
+    "name_en": "Olive groves and fruit trees"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 257,
+    "abbreviation": "LOC",
+    "name_es": "Asociación olivar-cítricos",
+    "name_en": "Olive groves and citrus trees"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 258,
+    "abbreviation": "LCF",
+    "name_es": "Asociación cítricos-frutales",
+    "name_en": "Citrus trees and other fruit trees"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 259,
+    "abbreviation": "LCS",
+    "name_es": "Asociación cítricos-frutales de cáscara",
+    "name_en": "Citrus trees and nut crops"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 260,
+    "abbreviation": "LFF",
+    "name_es": "Asociación frutales-frutales de cáscara",
+    "name_en": "Fruit trees and nut crops"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 280,
+    "abbreviation": "HUE",
+    "name_es": "Huerta",
+    "name_en": "Market gardens"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 290,
+    "abbreviation": "PRD",
+    "name_es": "Prados",
+    "name_en": "Meadows"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 300,
+    "abbreviation": "PST",
+    "name_es": "Pastizal",
+    "name_en": "Natural pasture"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 301,
+    "abbreviation": "PMT",
+    "name_es": "Pastizal-matorral",
+    "name_en": "Pasture and shrubland"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 302,
+    "abbreviation": "PPA",
+    "name_es": "Pasto arbolado",
+    "name_en": "Wooded pasture"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 310,
+    "abbreviation": "ARB",
+    "name_es": "Arbolado",
+    "name_en": "Tree cover"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 312,
+    "abbreviation": "FDC",
+    "name_es": "Frondosas caducifolias",
+    "name_en": "Deciduous broadleaf trees"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 313,
+    "abbreviation": "FDP",
+    "name_es": "Frondosas perennifolias",
+    "name_en": "Evergreen broadleaf trees"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 316,
+    "abbreviation": "CNF",
+    "name_es": "Coníferas",
+    "name_en": "Conifers"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 320,
+    "abbreviation": "MTR",
+    "name_es": "Matorral",
+    "name_en": "Shrubland"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 330,
+    "abbreviation": "TEV",
+    "name_es": "Terrenos con escasa o nula vegetación",
+    "name_en": "Land with sparse or no vegetation"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 331,
+    "abbreviation": "PDA",
+    "name_es": "Playas, dunas y arenales",
+    "name_en": "Beaches, dunes and sandy areas"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 335,
+    "abbreviation": "GNP",
+    "name_es": "Glaciares y nieves permanentes",
+    "name_en": "Glaciers and permanent snow"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 351,
+    "abbreviation": "ACM",
+    "name_es": "Acantilados marinos",
+    "name_en": "Sea cliffs"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 354,
+    "abbreviation": "COL",
+    "name_es": "Coladas lávicas",
+    "name_en": "Lava flows"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 400,
+    "abbreviation": "HUM",
+    "name_es": "Coberturas húmedas",
+    "name_en": "Wetland cover"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 412,
+    "abbreviation": "HTU",
+    "name_es": "Turberas",
+    "name_en": "Peatlands"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 421,
+    "abbreviation": "HMA",
+    "name_es": "Marismas",
+    "name_en": "Salt marshes"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 423,
+    "abbreviation": "HSA",
+    "name_es": "Salinas",
+    "name_en": "Salt pans"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 500,
+    "abbreviation": "AGU",
+    "name_es": "Coberturas de agua",
+    "name_en": "Water cover"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 511,
+    "abbreviation": "ACU",
+    "name_es": "Cursos de agua",
+    "name_en": "Watercourses"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 513,
+    "abbreviation": "ALG",
+    "name_es": "Lagos y lagunas",
+    "name_en": "Lakes and lagoons"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 514,
+    "abbreviation": "AEM",
+    "name_es": "Embalses",
+    "name_en": "Reservoirs"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 515,
+    "abbreviation": "ACA",
+    "name_es": "Canales",
+    "name_en": "Canals"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 522,
+    "abbreviation": "AES",
+    "name_es": "Estuarios",
+    "name_en": "Estuaries"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 523,
+    "abbreviation": "AMO",
+    "name_es": "Mares y océanos",
+    "name_en": "Seas and oceans"
+  },
+  {
+    "year": 2020,
+    "product": "SIOSE AR",
+    "code": 999,
+    "abbreviation": "DSC",
+    "name_es": "Desconocido",
+    "name_en": "Unknown"
+  }
+]
